@@ -175,7 +175,8 @@ const P = {
     ['Reverse Fly',3,7,10,'Rear delts'],['Overhead Triceps Extension',4,7,10,'Triceps'],['Leg-Press Calf Raise',4,7,10,'Calves']]},
   cardio:{tag:'Day 5',name:'Run + Abs',short:'RUN',run:45,ex:[
     ['Hanging Leg Raise',2,8,15,'Abs'],['Cable Crunch',2,7,10,'Abs']]},
-  rest:{tag:'Rest',name:'Rest day',short:'—',ex:[]}
+  rest:{tag:'Rest',name:'Rest day',short:'—',ex:[]},
+  push:{tag:'Gym paused for finals',name:'200 push-ups',short:'200',ex:[]}
 };
 // Sunday=0 … Saturday=6
 const SCHED = {6:'upper',0:'legs',1:'rest',2:'pull',3:'legs2',4:'cardio',5:'rest'};
@@ -212,11 +213,16 @@ let S=(()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.start)retu
   return {start:today(),workouts:{},weights:[],meals:{},mind:{},settled:[],pushups:0,locks:0,reward:'',claimed:{},checkins:{},best:{}}})();
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof syncSoon==='function')syncSoon()};
 S.study=S.study||{exam:'2026-12-29',hours:5,lectures:[]};
+if(!S.mig_finals){S.gymPause={from:'2026-12-14',to:'2027-01-11'};S.study.week=[10.5,10.5,10.5,10.5,10.5,10.5,10.5];S.mig_finals=1}
 let tab='today';
 
 /* ---------- rules ---------- */
-const dayKey=d=>SCHED[dow(d)];
-const isDone=d=>!!(S.workouts[d]&&S.workouts[d].done);
+// During finals the gym is paused: every day is a 200 push-up day instead (S.gymPause, synced).
+const PUSH_DAY=200;
+const gymPaused=d=>!!(S.gymPause&&d>=S.gymPause.from&&d<=S.gymPause.to);
+const dayKey=d=>gymPaused(d)?'push':SCHED[dow(d)];
+const pushOf=d=>(S.push||{})[d]||0;
+const isDone=d=>dayKey(d)==='push'?pushOf(d)>=PUSH_DAY:!!(S.workouts[d]&&S.workouts[d].done);
 function missed(){const out=[],t=today();for(let d=S.start;d<t;d=addDays(d,1))if(dayKey(d)!=='rest'&&!isDone(d)&&!S.settled.includes(d))out.push(d);return out}
 const weekStart=d=>addDays(d,-((dow(d)+6)%7));
 function weekComplete(ws){let n=0;for(let i=0;i<7;i++){const d=addDays(ws,i);if(dayKey(d)==='rest'||d<S.start)continue;if(!isDone(d))return false;n++}return n>0}
@@ -320,7 +326,7 @@ function vToday(){const t=today(),k=dayKey(t),w=S.workouts[t],ml=mealsDone(t),mn
   <div class="ring"><svg width="68" height="68"><circle cx="34" cy="34" r="29" fill="none" stroke="var(--line)" stroke-width="5"/><circle cx="34" cy="34" r="29" fill="none" stroke="var(--acc)" stroke-width="5" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-pct)}"/></svg><span>${Math.round(pct*100)}%</span></div></div>
   ${weekStrip()}${reward}
   <div class="card" style="padding:4px 16px">
-  ${k==='rest'?row(true,'Rest','Sleep 8 hours. Eat everything. Walk.','train'):row(isDone(t),P[k].name,isDone(t)?'Logged':w?loggedSets(w)+' of '+totalSets(k)+' sets':totalSets(k)+' sets'+(P[k].run?' + '+P[k].run+' min run':'')+' · miss it and the app locks','train')}
+  ${k==='push'?row(isDone(t),'200 push-ups',isDone(t)?'Done for today':pushOf(t)+' of 200 · gym paused for finals · miss it and the app locks','train'):k==='rest'?row(true,'Rest','Sleep 8 hours. Eat everything. Walk.','train'):row(isDone(t),P[k].name,isDone(t)?'Logged':w?loggedSets(w)+' of '+totalSets(k)+' sets':totalSets(k)+' sets'+(P[k].run?' + '+P[k].run+' min run':'')+' · miss it and the app locks','train')}
   ${row(ml===MEALS.length,'Fuel',ml+' of '+MEALS.length+' meals','fuel')}
   ${row(mn===HABITS.length,'Mind',mn+' of '+HABITS.length+' done','mind')}
   ${sd?row(sd.n===0,'Study',(timerOf('study')&&timerOf('study').since?'Studying now · ':'')+fmtH(tNow(timerOf('study')))+' of '+f1(studyGoal()/3600000)+' h · '+(sd.n===0?'queue clear':sd.n+' passes due'),'study'):''}
@@ -329,6 +335,11 @@ function vToday(){const t=today(),k=dayKey(t),w=S.workouts[t],ml=mealsDone(t),mn
   ${nx?`<div class="card row"><div class="sp"><div class="eyebrow">Next check-in</div><b>${nx[1]}</b> <span class="sub">· ${nice(nd,{day:'numeric',month:'short',year:'numeric'})}</span></div><div class="big">${left<=0?'Due':left+'d'}</div></div>`:''}`}
 
 function vTrain(){const t=today(),k=dayKey(t),p=P[k];let h=`<div class="eyebrow">${p.tag}</div><h1>${p.name}</h1>`;
+  if(k==='push'){const n=pushOf(t);return h+`<div class="sub">Gym is paused until ${nice(S.gymPause.to,{day:'numeric',month:'long'})}, so every day is 200 push-ups. Sets across the day count. Miss a day and the app locks.</div>
+    <div class="card" style="text-align:center;margin-top:18px"><div style="font-size:72px;font-weight:750;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums;${n>=PUSH_DAY?'color:var(--acc)':''}">${n}</div><div class="sub">of ${PUSH_DAY} today${n>=PUSH_DAY?' · done ✓':''}</div>
+    <div class="bar" style="margin-top:16px"><i style="width:${Math.min(100,n/PUSH_DAY*100)}%"></i></div>
+    <div class="pus" style="margin-top:16px">${[10,20,25,50].map(x=>`<button data-a="dp" data-n="${x}">+${x}</button>`).join('')}</div><button class="ghost" data-a="dp" data-n="-10">Undo 10</button></div>
+    <div class="note">The gym plan comes back automatically on ${nice(addDays(S.gymPause.to,1),{weekday:'long',day:'numeric',month:'long'})}.</div>`}
   if(k==='rest')h+=`<div class="sub">Nothing to lift today. Growth happens here: sleep, food, a walk.</div>`;
   else{const w=wk(t);h+=`<div class="sub" id="prog"></div><div class="bar" style="margin-top:12px"><i id="pbar"></i></div>`;
     h+=w.done?(w.timer&&tNow(w.timer)?`<div class="card row"><span class="sp"><div class="eyebrow">Session time</div></span><div class="big">${fmtT(tNow(w.timer))}</div></div>`:''):`<div class="card"><div class="eyebrow">${w.timer&&w.timer.since?'<span class="live"></span>Session running':'Session timer'}</div><div style="margin-top:10px">${timerHTML('gym')}</div></div>`;
@@ -341,7 +352,7 @@ function vTrain(){const t=today(),k=dayKey(t),p=P[k];let h=`<div class="eyebrow"
   h+=`<h2>Weekly volume</h2><div class="card"><table>${Object.entries(TARGETS).map(([m,[lo,hi]])=>`<tr><td>${m}</td><td class="${vol[m]>=lo&&vol[m]<=hi?'ok':'no'}">${vol[m]||0} sets</td><td>target ${lo===hi?lo:lo+'–'+hi}</td></tr>`).join('')}</table></div>
   <h2>The week</h2>`+[1,2,3,4,5,6,0].map(n=>{const q=P[SCHED[n]];return `<div class="card"><details><summary>${['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][n]} · ${q.name}<small>${q.ex.length?totalSets(SCHED[n])+' sets':''}</small></summary>${q.run?`<div class="note">Run ${q.run} min</div>`:''}<ul class="plain">${q.ex.map(e=>`<li>${e[0]}<span>${e[1]} × ${e[2]}–${e[3]}</span></li>`).join('')}</ul></details></div>`}).join('');
   return h}
-function updTrain(){const t=today(),k=dayKey(t);if(k==='rest'||tab!=='train')return;const w=wk(t),n=loggedSets(w),N=totalSets(k);
+function updTrain(){const t=today(),k=dayKey(t);if(k==='rest'||k==='push'||tab!=='train')return;const w=wk(t),n=loggedSets(w),N=totalSets(k);
   $('#prog').textContent=w.done?'Session logged. Done for today.':n+' of '+N+' sets logged';$('#pbar').style.width=(n/N*100)+'%';
   const b=$('#fin');b.disabled=w.done||!canFinish(w);b.textContent=w.done?'Completed':canFinish(w)?'Finish session':P[k].run&&!(+w.km>0&&+w.min>=P[k].run)?'Log the '+P[k].run+' min run to finish':'Log every set to finish';
   if($('#spd')){const sp=+w.km>0&&+w.min>0?w.km/w.min*60:0,pc=sp?60/sp:0;$('#spd').innerHTML=sp?`<b>${f1(sp)} km/h</b> · ${Math.floor(pc)}:${String(Math.round(pc%1*60)).padStart(2,'0')} min/km`:'Enter distance to see your speed.'}}
@@ -477,6 +488,7 @@ document.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!
   else if(a==='habit'){const m=mindOf(t);m[el.dataset.h]=!m[el.dataset.h];save();render()}
   else if(a==='claim'){S.claimed[el.dataset.w]=true;save();render();toast('Enjoy it. You earned it.')}
   else if(a==='closeM'){$('#modal').className=''}
+  else if(a==='dp'){const P_=S.push||(S.push={}),was=pushOf(t);P_[t]=Math.max(0,was+(+el.dataset.n));save();render();if(was<PUSH_DAY&&P_[t]>=PUSH_DAY)toast('200 done. Back to the books.')}
   else if(a==='tstart'){const tm=timerOf(el.dataset.k,true);if(!tm.since)tm.since=Date.now();save();render()}
   else if(a==='tpause'){const tm=timerOf(el.dataset.k,true);if(tm.since){tm.acc+=Date.now()-tm.since;tm.since=null}save();render()}
   else if(a==='more'){const b=S.study.bonus||(S.study.bonus={});b[t]=(b[t]||0)+(+el.dataset.m);save();render();toast('Added '+(el.dataset.m==='60'?'1 h':'30 min')+' to today')}
