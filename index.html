@@ -214,6 +214,7 @@ let S=(()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.start)retu
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof syncSoon==='function')syncSoon()};
 S.study=S.study||{exam:'2026-12-29',hours:5,lectures:[]};
 if(!S.mig_finals){S.gymPause={from:'2026-12-14',to:'2027-01-11'};S.study.week=[10.5,10.5,10.5,10.5,10.5,10.5,10.5];S.mig_finals=1}
+if(!S.mig_finals2){S.study.week=[11.5,11.5,11.5,11.5,11.5,5,11.5];S.mig_finals2=1}
 let tab='today';
 
 /* ---------- rules ---------- */
@@ -446,7 +447,8 @@ function vLock(m){const left=Math.max(0,PUSHUP_DEBT-S.pushups);
   <div class="bar" style="margin-top:22px"><i style="width:${S.pushups/PUSHUP_DEBT*100}%"></i></div>
   <div class="pus">${[10,20,25,50].map(n=>`<button data-a="pu" data-n="${n}">+${n}</button>`).join('')}</div>
   <button class="ghost" data-a="pu" data-n="-10">Undo 10</button>
-  <div class="note" style="margin-top:22px">Sets across the day count. Nothing else in the app works until the number is zero.</div></div>`}
+  <div class="note" style="margin-top:22px">Sets across the day count. Study and Cards stay open; everything else waits until the number is zero.</div>
+  <div class="grid2" style="margin-top:12px"><button class="ghost" data-a="go" data-t="study">Open Study</button><button class="ghost" data-a="go" data-t="cards">Open Cards</button></div></div>`}
 
 /* ---------- games ---------- */
 function makeSudoku(){const g=Array(81).fill(0),sh=a=>{for(let i=a.length-1;i>0;i--){const j=rnd(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -468,7 +470,7 @@ function gameDone(msg){mindOf(today()).game=true;save();$('#modal').className=''
 /* ---------- shell ---------- */
 const TABS=[['today','Today','<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/>'],['train','Train','<path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/>'],['study','Study','<path d="M3 8l9-4 9 4-9 4-9-4ZM7 10.5V15c2.5 2 7.5 2 10 0v-4.5"/>'],['cards','Cards','<rect x="3" y="7" width="13" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-3"/>'],['fuel','Fuel','<path d="M4 11h16a8 8 0 0 1-16 0ZM9 3c-1 1.5 1 2.5 0 4M14 3c-1 1.5 1 2.5 0 4"/>'],['mind','Mind','<path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5ZM12 6v13"/>'],['progress','Progress','<path d="M4 19V5M4 19h16M8 15l4-5 3 3 4-6"/>']];
 function toast(m){const t=$('#toast');t.textContent=m;t.className='on';clearTimeout(toast.t);toast.t=setTimeout(()=>t.className='',1800)}
-function render(){const m=missed();document.body.classList.toggle('locked',m.length>0);if(m.length){vLock(m);return}
+function render(){const m=missed(),open=tab==='study'||tab==='cards';document.body.classList.toggle('locked',m.length>0&&!open);if(m.length&&!open){vLock(m);return}
   $('#app').className=tab==='study'?'wide':'';if(tab==='cards')loadDecks();
   $('#app').innerHTML={today:vToday,train:vTrain,study:vStudy,cards:vCards,fuel:vFuel,mind:vMind,progress:vProgress}[tab]();
   $('#nav').innerHTML=TABS.map(t=>`<button class="${t[0]===tab?'on':''}" data-a="go" data-t="${t[0]}"><svg viewBox="0 0 24 24">${t[2]}</svg>${t[1]}</button>`).join('');updTrain()}
