@@ -214,6 +214,8 @@ let S=(()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.start)retu
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof syncSoon==='function')syncSoon()};
 S.study=S.study||{exam:'2026-12-29',hours:5,lectures:[]};
 if(!S.mig_finals){S.gymPause={from:'2026-12-14',to:'2027-01-11'};S.study.week=[10.5,10.5,10.5,10.5,10.5,10.5,10.5];S.mig_finals=1}
+// Exam is 11 Jan 2027; all first passes by 29 Dec.
+if(!S.mig_exam1){if(S.study.exam==='2026-12-29')S.study.exam='2027-01-11';S.study.p1by='2026-12-29';S.mig_exam1=1}
 if(S.study.first===undefined)S.study.first='Nephrology';
 if(!S.study.planStart){S.study.planStart='2026-12-14';S.study.logFrom=today()}
 if(!S.mig_finals2){S.study.week=[11.5,11.5,11.5,11.5,11.5,5,11.5];S.mig_finals2=1}
@@ -276,7 +278,7 @@ function plan(t0){const st=S.study,past=!!t0,t=t0||today(),ex=st.exam,p4=addDays
   for(let d=t;d<ex;d=addDays(d,1)){let used=0;const day=days[d]=[],cap=past?hrs(d)*60:capOf(d);if(!cap)continue;
     const pick=(p,lim)=>{for(const o of L){if(o.p!==p||o.e>d)continue;const c=PC[p];if(used>0&&used+c>lim)continue;day.push({l:o.l,p});used+=c;o.p++;o.e=o.p>4?'9':later(addDays(d,GAP[o.p]),o.p===4?p4:d)}};
     // pass 1 must finish 13 days out so passes 2–4 still fit with their gaps; speed it up when behind
-    const r1=L.filter(o=>o.p===1).length,dl1=addDays(ex,-13);
+    const r1=L.filter(o=>o.p===1).length,dl1=st.p1by||addDays(ex,-13);
     pick(1,d<dl1?Math.min(cap,Math.max(cap*.55,r1*PC[1]/Math.max(1,gap(d,dl1)))):cap);[4,3,2].forEach(p=>pick(p,cap));pick(1,cap)}
   return{days,need,short:L.reduce((a,o)=>a+left(o),0)}}
 // Past days: the plan is rebuilt every day, so each day's list is saved the first time it is seen (S.study.log).
@@ -416,7 +418,7 @@ function vStudy(){logToday();const st=S.study,t=today(),n=st.lectures.length,dl=
   const courses=[...new Set([...COURSES,...st.lectures.map(l=>l.c)])],doneP=st.lectures.reduce((a,l)=>a+ps(l),0);
   const qMin=q.reduce((s,x)=>s+PC[x.p],0),p1=st.lectures.filter(l=>l.done[1]).length,mc=st.lectures.flatMap(l=>l.mcq||[]),mr=mc.reduce((a,x)=>a+x.r,0),mn=mc.reduce((a,x)=>a+x.n,0);
   let h=`<div class="eyebrow">Finals · ${nice(st.exam,{day:'numeric',month:'long'})}</div><h1>Study</h1><div class="sub">${Math.max(0,dl)} days left · ${n} lectures · ${doneP} of ${n*4} passes done</div>`;
-  if(n)h+=`<div class="tiles donly"><div class="card"><div class="big">${Math.max(0,dl)}</div><small>days until ${nice(st.exam,{day:'numeric',month:'short'})}</small></div><div class="card"><div class="big">${Math.round(doneP/(n*4)*100)}%</div><small>${doneP} of ${n*4} passes done</small></div><div class="card"><div class="big">${f1(qMin/60)} h</div><small>${q.length} passes today</small></div><div class="card"><div class="big">${p1}/${n}</div><small>first passes · due ${nice(addDays(st.exam,-13),{day:'numeric',month:'short'})}</small></div></div>`;
+  if(n)h+=`<div class="tiles donly"><div class="card"><div class="big">${Math.max(0,dl)}</div><small>days until ${nice(st.exam,{day:'numeric',month:'short'})}</small></div><div class="card"><div class="big">${Math.round(doneP/(n*4)*100)}%</div><small>${doneP} of ${n*4} passes done</small></div><div class="card"><div class="big">${f1(qMin/60)} h</div><small>${q.length} passes today</small></div><div class="card"><div class="big">${p1}/${n}</div><small>first passes · due ${nice(st.p1by||addDays(st.exam,-13),{day:'numeric',month:'short'})}</small></div></div>`;
   const set=`<div class="card"><label style="margin-top:0">Exam date</label><input type="date" data-f="exam" value="${st.exam}">
   <label>Study hours you can give each day</label><div class="week">${[1,2,3,4,5,6,0].map(i=>`<div><div class="note" style="text-align:center;margin:0 0 4px">${'SMTWTFS'[i]}</div><input type="number" inputmode="decimal" step="0.5" min="0" data-f="wh" data-d="${i}" value="${hrs(addDays(t,(i-dow(t)+7)%7))}" style="padding:10px 0;text-align:center"></div>`).join('')}</div>
   <label>Start with</label><div class="chips">${[['','No preference'],...courses.map(c=>[c,CSHORT[c]||c])].map(([v,n_])=>`<button class="${(st.first||'')===v?'on':''}" data-a="pfirst" data-v="${v}">${n_}</button>`).join('')}</div>
