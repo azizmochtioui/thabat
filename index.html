@@ -549,10 +549,15 @@ const ivTxt=n=>n?n+'d':'<1m';
 function grade(c,g){const C=S.cards||(S.cards={}),s=C[c.id]||{i:0,e:250,r:0,l:0},n=ivl(c,g);
   s.e=Math.max(130,s.e+[-20,-15,0,15][g]);s.r++;if(g===0)s.l++;s.i=n;s.d=addDays(today(),n);C[c.id]=s;save();
   const q=fc.run.q;q.splice(fc.run.i,1);if(g===0)q.splice(Math.min(q.length,fc.run.i+3),0,c.id);else fc.run.done++;
-  fc.run.flip=false;fc.run.pick=null;drawCard()}
+  fc.run.flip=false;fc.run.pick=null;
+  if(fc.run.kind==='all'){const R=fc.run;R.seen.add(c.id);let k=R.pos;while(k<R.base.length&&R.seen.has(R.base[k]))k++;R.pos=k;(S.allPos||(S.allPos={}))[R.key]=k;save()}
+  drawCard()}
+const allKey=()=>fc.course+'|'+fc.set+'|'+fc.lec;
 function startRun(kind){const p=pool();let ids;
   if(kind==='due')ids=p.filter(cardDue).map(c=>c.id);
   else if(kind==='new')ids=p.filter(c=>!cst(c.id)).slice(0,20).map(c=>c.id);
+  else if(kind==='all'){const base=p.map(c=>c.id),key=allKey();let pos=(S.allPos||{})[key]||0;if(pos>=base.length)pos=0;
+    if(!base.length){toast('Nothing to study here');return}fc.run={q:base.slice(pos),i:0,done:0,flip:false,pick:null,kind,key,base,pos,seen:new Set(base.slice(0,pos))};drawCard();return}
   else ids=p.map(c=>c.id).sort(()=>Math.random()-.5).slice(0,30);
   if(!ids.length){toast('Nothing to study here');return}fc.run={q:ids,i:0,done:0,flip:false,pick:null,kind};drawCard()}
 function fmtCard(t){const lines=esc(t||'').split('\n');if(lines.some(l=>/^\s*[•\-]\s/.test(l)))return lines.map(l=>/^\s*[•\-]\s/.test(l)?`<li>${l.replace(/^\s*[•\-]\s/,'')}</li>`:l?`<p>${l}</p>`:'').join('').replace(/(<li>[\s\S]*?<\/li>)(?!<li>)/g,'<ul class="cb">$1</ul>').replace(/<\/ul><ul class="cb">/g,'');return lines.join('<br>')}
@@ -583,6 +588,7 @@ function vCards(){const st=S.study,courses=COURSES.filter(c=>(DECK||[]).some(x=>
   <label>Lectures</label><select data-f="flec"><option value="">All lectures</option><option value="*studied" ${fc.lec==='*studied'?'selected':''}>Only lectures I've done pass 1 on</option>${st.lectures.filter(l=>!fc.course||l.c===fc.course).map(l=>`<option value="${esc(l.t)}" ${fc.lec===l.t?'selected':''}>${esc((fc.course?'':CSHORT[l.c]+' · ')+l.t)}</option>`).join('')}</select>
   <div class="grid2" style="margin-top:12px"><button class="btn" style="margin:0" data-a="crun" data-k="due" ${due?'':'disabled'}>Review due · ${due}</button><button class="ghost" style="margin:0;color:var(--text)" data-a="crun" data-k="new" ${nw?'':'disabled'}>Learn new · ${Math.min(20,nw)}</button></div>
   <button class="ghost" data-a="crun" data-k="cram" ${p.length?'':'disabled'}>Cram: 30 random from this selection</button>
+  ${(()=>{const ap=Math.min((S.allPos||{})[allKey()]||0,p.length),mid=ap>0&&ap<p.length;return `<button class="ghost" style="color:var(--text)" data-a="crun" data-k="all" ${p.length?'':'disabled'}>${mid?`Continue all cards · ${ap}/${p.length}`:`All cards in order · ${p.length}`}</button>${mid?`<button class="ghost" data-a="callreset">Start all cards over</button>`:''}`})()}
   <div class="note">${p.length} cards in this selection · ${p.length-nw} seen</div></div>
   <h2>By course</h2><div class="card"><table>${courses.map(c=>{const a=DECK.filter(x=>x.course===c);return `<tr><td>${c}</td><td>${a.filter(x=>cst(x.id)).length}/${a.length} seen</td><td>${a.filter(cardDue).length} due</td></tr>`}).join('')}</table></div>`;
   return h}
@@ -590,6 +596,7 @@ document.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!
   if(a==='fcourse'){fc.course=el.dataset.v;fc.lec='';render()}
   else if(a==='fset'){fc.set=el.dataset.v;render()}
   else if(a==='crun')startRun(el.dataset.k);
+  else if(a==='callreset'){if(S.allPos)delete S.allPos[allKey()];save();render()}
   else if(a==='cflip'){fc.run.flip=true;drawCard()}
   else if(a==='cgrade'){const c=DECK.find(x=>x.id===fc.run.q[fc.run.i]);grade(c,+el.dataset.g)}
   else if(a==='cpick'){fc.run.pick=+el.dataset.i;drawCard()}
