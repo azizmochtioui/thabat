@@ -215,6 +215,10 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typ
 S.study=S.study||{exam:'2026-12-29',hours:5,lectures:[]};
 if(!S.mig_finals){S.gymPause={from:'2026-12-14',to:'2027-01-11'};S.study.week=[10.5,10.5,10.5,10.5,10.5,10.5,10.5];S.mig_finals=1}
 if(!S.mig_finals2){S.study.week=[11.5,11.5,11.5,11.5,11.5,5,11.5];S.mig_finals2=1}
+// One-time: add every lecture with its Pass 2 topic list from decks/lectures.json (no manual import needed).
+async function seedLectures(){if(S.mig_lec1)return;try{const a=(await fetch('decks/lectures.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()})).lectures||[];
+  let n=0;a.forEach(x=>{let l=S.study.lectures.find(y=>y.c===x.c&&y.t===x.t);if(!l){S.study.lectures.push({id:uid(),c:x.c,t:x.t,sk:x.sk||[],done:{}});n++}else if(!(l.sk||[]).length&&x.sk)l.sk=x.sk});
+  S.mig_lec1=1;save();render();if(n)toast(n+' lectures added')}catch(e){}}
 let tab='today';
 
 /* ---------- rules ---------- */
@@ -688,6 +692,8 @@ document.addEventListener('click',async e=>{const el=e.target.closest('[data-a]'
 setInterval(()=>{if(!document.hidden)syncNow()},30000);
 addEventListener('online',syncNow);
 save();render();syncNow();
+
+setTimeout(seedLectures,800);
 </script>
 </body>
 </html>

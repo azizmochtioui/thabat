@@ -1,0 +1,2174 @@
+{
+ "lectures": [
+  {
+   "c": "Medical Imaging",
+   "t": "Medical physics and modalities I",
+   "sk": [
+    "Overview of imaging modalities",
+    "Ionising radiation and the electromagnetic spectrum",
+    "X-ray production: the X-ray tube and Roentgen",
+    "Radiation injury",
+    "Radiographic densities: why things look white or black",
+    "Digital radiography (direct capture)",
+    "Factors affecting the radiograph and scatter",
+    "CT principle",
+    "CT numbers / Hounsfield units and windows",
+    "X-ray contrast agents"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Medical physics and modalities II",
+   "sk": [
+    "MRI principle",
+    "MRI history and pros/cons vs CT",
+    "T1 vs T2 vs proton density weighting",
+    "Ultrasound principle",
+    "Ultrasound echogenicity and artefacts (B-mode)",
+    "Ultrasound pros, cons and Doppler",
+    "Mammography",
+    "Radiation dose comparison and ALARA"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Contrast media: uses and safety",
+   "sk": [
+    "Contrast media: definition and routes of administration",
+    "Positive vs negative contrast",
+    "Contrast agents by modality",
+    "Clinical applications: arthrography, angiography, myelography and others",
+    "Barium sulphate",
+    "Contrast-enhanced ultrasound (CEUS)",
+    "Pre-contrast checklist",
+    "Adverse reactions to iodinated contrast",
+    "Contrast-induced nephropathy and AKI staging",
+    "Reducing CIN risk: medications and hydration",
+    "Adverse effects of MRI (gadolinium) contrast"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Chest X-ray interpretation I and II",
+   "sk": [
+    "14-step routine for reporting a plain chest film",
+    "PA vs AP vs lateral",
+    "Technical quality: inspiration",
+    "Technical quality: penetration",
+    "Technical quality: rotation and angulation",
+    "ABCDEFGHI approach",
+    "Airway and endotracheal tube position",
+    "Bones and soft tissues",
+    "Cardiac silhouette and CT ratio",
+    "Diaphragm and gastric bubble",
+    "Pleura and effusions",
+    "Lung fields, zones, lobes and fissures",
+    "Hidden areas",
+    "Hila and mediastinum",
+    "Insertions and artefacts"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Approach to mediastinal masses on CXR",
+   "sk": [
+    "Mediastinal vs lung (parenchymal) mass on CXR",
+    "Mediastinal compartments (anatomy and lateral view)",
+    "Localising signs for mediastinal masses",
+    "Mediastinal masses: overall frequencies",
+    "Anterior mediastinal differential",
+    "Middle mediastinal differential",
+    "Posterior mediastinal differential",
+    "Further work-up of a mediastinal mass",
+    "Bronchogenic cyst"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Approach to opacities on chest radiograph",
+   "sk": [
+    "Four patterns of increased density on CXR",
+    "Consolidation: features",
+    "Causes of consolidation by pattern (lobar, diffuse, multifocal)",
+    "Batwing vs reverse batwing consolidation",
+    "Interstitial patterns on CXR",
+    "Langerhans cell histiocytosis (lung)",
+    "Atelectasis on CXR (from opacities lecture)",
+    "Nodules and masses",
+    "Lucencies and cavitation"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Diseases of the pleura",
+   "sk": [
+    "Pleural anatomy and normal appearance",
+    "Types of pleural fluid",
+    "Bilateral vs unilateral effusions",
+    "Pleural effusion on erect CXR",
+    "Pleural effusion on supine CXR",
+    "Lateral decubitus, subpulmonic and loculated effusion",
+    "Ultrasound and CT of pleural effusion",
+    "Pneumothorax: types and causes",
+    "Pneumothorax imaging signs",
+    "Pleural thickening: benign vs malignant",
+    "Pleural calcification",
+    "Solitary fibrous tumour of the pleura",
+    "Malignant mesothelioma and other pleural tumours"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Diagnostic approach to atelectasis",
+   "sk": [
+    "Atelectasis: definition and types",
+    "Atelectasis: key CXR findings",
+    "Obstructive atelectasis: causes and CXR features",
+    "Compressive atelectasis",
+    "Right upper lobe collapse",
+    "Right middle lobe collapse",
+    "Right lower lobe collapse",
+    "Left upper lobe collapse",
+    "Left lower lobe collapse",
+    "Complete lung collapse"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Lung nodules, masses and lung cancer",
+   "sk": [
+    "Solitary pulmonary nodule vs mass",
+    "Benign vs malignant: calcification",
+    "Benign vs malignant: size and growth",
+    "Benign vs malignant: shape, margins and other CT features",
+    "Nodule follow-up (as covered in the lecture)",
+    "Lung cancer: epidemiology and presentation",
+    "Lung cancer types on imaging",
+    "NSCLC staging (TNM)"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Pulmonary oedema and CHF on chest radiograph",
+   "sk": [
+    "Pulmonary oedema: definition and pathophysiological categories",
+    "Causes of pulmonary oedema: cardiogenic vs non-cardiogenic",
+    "Pulmonary oedema: radiographic features on plain film (overview)",
+    "Upper lobe venous diversion (cephalisation) and artery-to-bronchus ratio",
+    "Interstitial oedema signs: peribronchial cuffing, perihilar haze, Kerley lines",
+    "Alveolar oedema signs and batwing distribution",
+    "Stages of congestive heart failure on CXR (PCWP correlation)",
+    "Congestive heart failure: pathophysiology (LV vs RV failure)",
+    "Cardiothoracic ratio and enlarged cardiac silhouette",
+    "Pleural effusion in CHF",
+    "Vascular pedicle width (VPW)",
+    "Azygos vein dilatation and right ventricular failure"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Pulmonary embolism imaging",
+   "sk": [
+    "Pulmonary and bronchial circulation",
+    "Pulmonary embolism: epidemiology and embolic sources",
+    "Risk factors and clinical picture of PE",
+    "Non-imaging tests and D-dimer",
+    "Imaging tests for PE: CTPA vs V/Q scintigraphy",
+    "CTPA technique",
+    "CTPA findings in acute PE",
+    "Right ventricular strain on CTPA",
+    "Saddle embolus",
+    "Pulmonary infarct on CT",
+    "CTPA findings in chronic PE"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Obstructive lung disease, emphysema and interstitial disease",
+   "sk": [
+    "COPD: definition, components and risk factors",
+    "Chronic bronchitis: definition and imaging",
+    "Emphysema: definition and radiographic signs of obstructive disease on CXR",
+    "Emphysema types on CT: overview",
+    "Centrilobular emphysema",
+    "Panlobular emphysema",
+    "Paraseptal emphysema and bullae",
+    "Saber-sheath trachea",
+    "Sarcoidosis: clinical features and staging",
+    "Sarcoidosis: pulmonary CT findings and fibrosis",
+    "Interstitial lung disease: other causes listed"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Pulmonary infectious/inflammatory disease and idiopathic interstitial pneumonia",
+   "sk": [
+    "Pneumonia classification: CAP, HCAP, HAP, VAP",
+    "Role of CXR and CT in pneumonia",
+    "Lobar pneumonia",
+    "Silhouette sign",
+    "Bronchopneumonia",
+    "Interstitial pneumonia",
+    "Complications: lung abscess and cavitation",
+    "Primary pulmonary tuberculosis",
+    "Post-primary (reactivation) tuberculosis",
+    "Fungal infection: aspergilloma (mycetoma) in TB cavity"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Abdominal plain film: a site-specific approach",
+   "sk": [
+    "Systematic approach to the abdominal X-ray (AXR)",
+    "Normal gas pattern, fluid levels and the 3-6-9 rule",
+    "Small vs large bowel on AXR",
+    "Acute abdominal series: views and what each shows",
+    "Localised ileus (sentinel loops)",
+    "Generalised ileus",
+    "Mechanical small bowel obstruction: signs and causes",
+    "Closed loop obstruction and related signs",
+    "Mechanical large bowel obstruction",
+    "Volvulus: sigmoid vs caecal",
+    "Colitis and colonic wall signs",
+    "Free intraperitoneal air: technique, causes and signs",
+    "Air in the bowel wall (pneumatosis intestinalis)",
+    "Biliary vs portal venous gas",
+    "Soft tissue masses and calcifications by pattern"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Ultrasound of the abdomen and FAST",
+   "sk": [
+    "Ultrasound basics and language",
+    "B-mode and Doppler",
+    "Advantages and disadvantages of ultrasound",
+    "Liver/gallbladder US: indications and normal liver",
+    "Liver size abnormalities",
+    "Diffuse liver disease on US",
+    "Focal liver lesions",
+    "Hepatic vascular abnormalities",
+    "Biliary tree and gallbladder pathology",
+    "Pancreas and spleen on US",
+    "FAST: principles and views",
+    "FAST: limitations"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Axial imaging of the abdomen",
+   "sk": [
+    "Purpose of contrast-enhanced CT and phases",
+    "Uses of non-enhanced CT (NECT)",
+    "Early arterial phase",
+    "Late arterial phase",
+    "Hepatic (portal venous / late portal) phase",
+    "Nephrogenic phase",
+    "Delayed (wash-out/equilibrium) phase",
+    "Choosing the CT phase for the pathology",
+    "Normal axial CT anatomy of the upper abdomen",
+    "MRI basics and signal characteristics"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Common surgical problems of the small bowel",
+   "sk": [
+    "Small bowel imaging: modalities and challenges",
+    "Small vs large bowel on imaging",
+    "CT anatomy and vascular supply of the small bowel",
+    "Small bowel obstruction: pathophysiology, causes and AXR",
+    "Small bowel obstruction on CT",
+    "Small bowel (acute mesenteric) ischaemia",
+    "Intussusception",
+    "Gallstone ileus",
+    "Small bowel tumours: overview and comparison",
+    "Small bowel adenocarcinoma",
+    "Small bowel lymphoma, carcinoid and GIST",
+    "Pneumoperitoneum",
+    "Superior mesenteric artery syndrome"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Common surgical problems of the large bowel",
+   "sk": [
+    "Large bowel imaging: modalities, barium enema and virtual colonoscopy",
+    "Large bowel obstruction: pathophysiology and clinical features",
+    "Large bowel obstruction: causes and imaging",
+    "Sigmoid and caecal volvulus: AXR and CT signs",
+    "Colorectal polyps: types and morphology",
+    "Polyposis syndromes",
+    "Colorectal cancer: features and imaging",
+    "Diverticular disease: natural history",
+    "Simple vs complicated diverticular disease and imaging",
+    "Ischaemic colitis"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Inflammatory bowel disease",
+   "sk": [
+    "IBD: definition, epidemiology, genetics, environment",
+    "Crohn's vs UC: pathology",
+    "Crohn's vs UC: distinguishing clinical characteristics",
+    "Crohn's vs UC: endoscopy",
+    "Imaging modalities in IBD: plain film and ultrasound",
+    "Ulcerative colitis: radiological (barium/CT) signs",
+    "Crohn's disease: fluoroscopic signs",
+    "Crohn's disease: CT findings (incl. fat halo and comb sign)",
+    "MR enterography / MR enteroclysis in Crohn's",
+    "Extra-intestinal manifestations of IBD"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Imaging of the oesophagus and stomach",
+   "sk": [
+    "Oesophagus: pathology and modality choice",
+    "Oesophageal rings, webs and diverticula",
+    "Zenker's diverticulum",
+    "Oesophageal motility disorders and diffuse oesophageal spasm",
+    "Achalasia",
+    "Scleroderma oesophagus",
+    "Pseudo-achalasia",
+    "Oesophageal cancer: barium appearances",
+    "Upper GI series: preparation and technique",
+    "Radiographic anatomy of the stomach",
+    "Benign gastric ulcer: barium signs",
+    "Gastric cancer: barium and CT appearances"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Musculoskeletal imaging",
+   "sk": [
+    "Five ways to image MSK and which modality for which question",
+    "Strengths and limits of X-ray, CT and MRI",
+    "MRI signal basics in MSK imaging",
+    "Normal anatomy of long bones and extremity landmarks",
+    "Growing skeleton, growth plates and paediatric fractures",
+    "Finding, describing and reporting a fracture",
+    "Fracture types (patterns of the fracture line)",
+    "Approach to arthritis: categories and ABCDEs",
+    "Osteoarthritis and erosive osteoarthritis",
+    "Haemochromatosis arthropathy",
+    "Rheumatoid arthritis: imaging",
+    "Osteoarthritis vs rheumatoid arthritis",
+    "Seronegative spondyloarthropathies",
+    "Septic arthritis",
+    "Crystal arthropathies: gout and CPPD"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Bone imaging and polytrauma",
+   "sk": [
+    "Systematic approach to a bone lesion",
+    "Differential diagnosis by morphology and age",
+    "Zone of transition and Lodwick classification",
+    "Periosteal reaction and cortical destruction",
+    "Location of bone lesions",
+    "Matrix of bone lesions",
+    "Benign versus aggressive signs",
+    "Well-defined lytic lesions: FEGNOMASHIC",
+    "Ill-defined lytic lesions",
+    "Sclerotic lesions",
+    "Cartilage-forming tumours",
+    "Role of imaging in polytrauma and algorithms",
+    "C-spine imaging rules",
+    "FAST and CT technique in trauma",
+    "CT checklist by region: brain, chest and solid organs"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Imaging of the liver",
+   "sk": [
+    "Dual blood supply of the liver and why it matters for imaging",
+    "Couinaud segments and normal liver checklist",
+    "Liver imaging modalities: ultrasound, CEUS, CT, MRI",
+    "Contrast media: iodinated, oral and MRI agents, safety",
+    "Contrast phases and enhancement patterns",
+    "Liver MRI sequences and what each answers",
+    "Describing a liver lesion",
+    "Steatosis and focal fat",
+    "Cirrhosis and portal hypertension",
+    "Simple cyst and cystic lesions that are not simple",
+    "Haemangioma: imaging",
+    "Focal nodular hyperplasia (FNH)",
+    "Hepatocellular adenoma and FNH vs adenoma",
+    "Hepatocellular carcinoma: imaging and non-invasive diagnosis",
+    "LI-RADS",
+    "TACE and SIRT",
+    "Fibrolamellar carcinoma and intrahepatic cholangiocarcinoma",
+    "Liver metastases",
+    "Incidental liver lesion algorithm, pitfalls and biopsy"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Interventional radiology and paediatric radiology I",
+   "sk": [
+    "What interventional radiology is",
+    "Seldinger technique",
+    "Vascular IR: open, close, remove, divert",
+    "Mechanical thrombectomy in stroke",
+    "Interventional oncology: the four Ds",
+    "Checks before and after an IR procedure",
+    "Imaging children: principles and imaging ladder",
+    "Normal variants in children",
+    "Six paediatric emergencies by age",
+    "Malrotation with midgut volvulus",
+    "Necrotising enterocolitis",
+    "Hypertrophic pyloric stenosis",
+    "Intussusception",
+    "Inhaled or swallowed foreign body",
+    "Appendicitis in children"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Paediatric radiology II",
+   "sk": [
+    "Reading a neonatal CXR: six steps",
+    "Neonatal lines and tubes: tip positions",
+    "Neonatal CXR pitfalls",
+    "Chest infections in children: when to image",
+    "Congenital heart disease: cyanosis x lung vessels and three-step approach",
+    "Shunt lesions",
+    "Classic heart shapes",
+    "Paediatric urinary tract: which test when",
+    "Congenital kidney anomalies",
+    "Wilms tumour vs neuroblastoma",
+    "Urinary tract trauma in children",
+    "Child abuse: red flags",
+    "Child abuse: fracture specificity",
+    "Abusive head trauma, workup and differential"
+   ]
+  },
+  {
+   "c": "Medical Imaging",
+   "t": "Spine imaging",
+   "sk": [
+    "Who needs imaging after neck trauma (NEXUS)",
+    "X-ray vs CT vs MRI in spinal disease",
+    "C-spine X-ray series",
+    "Reading the lateral C-spine: normal anatomy and ABCS",
+    "Alignment: the four lines",
+    "AP and odontoid (open-mouth) views",
+    "Three-column concept, stability and the posterior ligamentous complex",
+    "Mechanisms and fracture patterns",
+    "Wedge compression vs burst fracture",
+    "Hyperextension injuries and central cord syndrome",
+    "Hangman's fracture",
+    "Jefferson fracture",
+    "Degenerative spine and disc herniation terminology",
+    "Spinal canal stenosis",
+    "Cauda equina syndrome"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Kidney anatomy & physiology in kidney disease",
+   "sk": [
+    "Components of the nephron",
+    "Glomerular filtration barrier: layers",
+    "Role of podocytes in proteinuria",
+    "Congenital nephrotic syndrome (Finnish type)",
+    "Alport syndrome and collagen IV",
+    "Endothelium as a cause of proteinuria",
+    "Tubular sodium handling and where each diuretic acts",
+    "RAAS in renal hypoperfusion",
+    "Drugs to avoid in renal hypoperfusion",
+    "Effects of ANG II inhibition in proteinuric disease"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Sodium and water disorders",
+   "sk": [
+    "Sodium–water relationship and total body water",
+    "Approach to hyponatraemia (osmolality, volume status)",
+    "SIADH: definition and criteria",
+    "SIADH: causes",
+    "Drug-induced hyponatraemia",
+    "Symptoms of hyponatraemia",
+    "Treatment of acute symptomatic hyponatraemia",
+    "Treatment of chronic asymptomatic hyponatraemia",
+    "Complications of correction",
+    "Formulas for therapeutic targets",
+    "Hypernatraemia: pathophysiology and signs",
+    "Diabetes insipidus: types and water deprivation test",
+    "Treatment of hypernatraemia and diabetes insipidus",
+    "Worked cases: hypo- and hypernatraemia"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Potassium disorders",
+   "sk": [
+    "Intracellular potassium physiology",
+    "Electrophysiology and ECG of hypokalaemia",
+    "Clinical manifestations of hypokalaemia",
+    "Aldosterone and plasma potassium",
+    "Primary aldosteronism: who to screen",
+    "Renal handling of potassium",
+    "Causes of hypokalaemia",
+    "Treating hypokalaemia",
+    "Causes of hyperkalaemia",
+    "Metabolic acidosis and potassium",
+    "Hyperkalaemia and the heart: ECG changes",
+    "Priorities in emergency hyperkalaemia management"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Calcium and phosphate disorders",
+   "sk": [
+    "The three hormones regulating calcium and phosphate",
+    "Why the Ca × P product misleads; CKD-MBD position",
+    "Calcium distribution in the body",
+    "Correcting calcium for albumin",
+    "Hypercalcaemia: causes",
+    "Hypercalcaemia: symptoms and signs",
+    "Hypercalcaemia: management",
+    "Hypocalcaemia: causes",
+    "Hypocalcaemia: symptoms and signs",
+    "Phosphate distribution and regulation",
+    "Hyperphosphataemia: causes",
+    "Hypophosphataemia: causes and consequences"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Renal tubular acidosis",
+   "sk": [
+    "When to look for RTA",
+    "Stepwise approach to normal anion gap metabolic acidosis",
+    "Urine anion gap",
+    "Mechanism of type 1, 2 and 4 RTA",
+    "Type 1 (distal) RTA: features and causes",
+    "Type 2 (proximal) RTA and Fanconi syndrome",
+    "Type 4 RTA: features and causes",
+    "Telling the types apart (urine pH, potassium, stones)",
+    "Treatment of each type",
+    "Clinical case"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Secondary hypertension",
+   "sk": [
+    "Definition and epidemiology",
+    "When to suspect secondary hypertension",
+    "Causes by age group",
+    "Primary aldosteronism: aldosterone physiology",
+    "Primary aldosteronism: screening with ARR",
+    "ARR practical pitfalls",
+    "Primary aldosteronism: diagnostic algorithm",
+    "Resistant hypertension: definition",
+    "Medications causing hypertension",
+    "Clinical clues and examination findings per cause",
+    "Renovascular hypertension",
+    "Other endocrine causes"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Acute and chronic renal failure",
+   "sk": [
+    "AKI: definition and KDIGO staging",
+    "Pre-renal AKI: causes",
+    "Intrinsic renal AKI: causes",
+    "Post-renal AKI: causes",
+    "Urinalysis and urinary casts",
+    "Distinguishing pre-renal AKI from ATN",
+    "AKI management",
+    "Urgent dialysis indications",
+    "CKD: definition and staging (GFR and albuminuria)",
+    "CKD: causes",
+    "CKD complications",
+    "CKD management and renal replacement options"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Introduction to glomerular diseases",
+   "sk": [
+    "What glomerular diseases are; primary vs secondary",
+    "Nephritic vs nephrotic presentation",
+    "Kidney biopsy: indications and technique",
+    "Reading light microscopy, immunofluorescence and EM",
+    "Foot process effacement",
+    "Immunofluorescence patterns",
+    "Crescentic glomerulonephritis / RPGN",
+    "Treatment principles in glomerular disease"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Nephrotic syndrome",
+   "sk": [
+    "Definition",
+    "Role of podocytes",
+    "Pathogenesis of oedema",
+    "Presentation and history",
+    "Primary vs secondary causes",
+    "Age-related causes",
+    "Differential diagnosis",
+    "Complications of nephrotic-range proteinuria",
+    "Laboratory work-up",
+    "Renal ultrasound",
+    "Treatment"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Primary glomerulonephritides",
+   "sk": [
+    "Modes of presentation of glomerular disease",
+    "Minimal change disease",
+    "FSGS: primary, secondary and genetic",
+    "FSGS: presentation and course",
+    "Membranous nephropathy and anti-PLA2R",
+    "Membranous nephropathy: course and treatment",
+    "IgA nephropathy: pathogenesis",
+    "IgA nephropathy: clinical presentation",
+    "IgA nephropathy: prognosis and treatment",
+    "Membranoproliferative GN: pattern and causes"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "The kidney in systemic disease",
+   "sk": [
+    "SLE: serology",
+    "Lupus nephritis: classes",
+    "Lupus nephritis: goals and induction treatment",
+    "ANCA vasculitis: terminology and pathogenesis",
+    "GPA: clinical features",
+    "MPA: clinical features",
+    "Anti-GBM disease",
+    "Pulmonary-renal syndromes",
+    "Cryoglobulins: classification",
+    "Cryoglobulinaemia: clinical features and diagnosis",
+    "Cryoglobulinaemia: renal involvement and management",
+    "Systemic sclerosis: limited vs diffuse",
+    "Scleroderma renal crisis and its treatment"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Diabetes and the kidney",
+   "sk": [
+    "Diabetic vascular complications",
+    "Definition and stages of diabetic kidney disease",
+    "Pathophysiology: hyperfiltration and Ang II",
+    "Histology (LM, EM, IF)",
+    "Microalbuminuria as a marker",
+    "Risk factors for progression",
+    "Glomerulo-tubular interaction in diabetes",
+    "ANG II inhibition",
+    "SGLT2 inhibitors: nephroprotection",
+    "Finerenone",
+    "When to suspect a non-diabetic glomerulopathy"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Thrombotic microangiopathies and the kidney",
+   "sk": [
+    "TMA: definition and features",
+    "Differential diagnosis of TMA",
+    "Pre-eclampsia: pathophysiology",
+    "Mild vs severe pre-eclampsia, eclampsia, HELLP",
+    "Malignant hypertension",
+    "Scleroderma renal crisis",
+    "HUS: STEC-associated",
+    "TTP and ADAMTS13 / VWF",
+    "Complement pathways and atypical HUS",
+    "Eculizumab: indication and mechanism",
+    "Long-term outcome of aHUS"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Myeloma and the kidney",
+   "sk": [
+    "Plasma cells and immunoglobulins",
+    "Monoclonal proteins and the M-spike",
+    "Premalignant states",
+    "Pathogenesis of multiple myeloma",
+    "Myeloma-defining events",
+    "Clinical and radiological features",
+    "Diagnostic tests and criteria",
+    "Kidney disease in myeloma: frequency and outcomes",
+    "Mechanisms of kidney injury",
+    "Light chain cast nephropathy",
+    "AL amyloidosis",
+    "Other monoclonal kidney diseases (differential)"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Onconephrology",
+   "sk": [
+    "Renal cell carcinoma: types",
+    "RCC: risk factors",
+    "RCC: clinical presentation",
+    "RCC: imaging and tissue diagnosis",
+    "RCC: TNM staging and prognosis",
+    "RCC: treatment overview",
+    "Immune checkpoint inhibitors",
+    "Anti-angiogenic (anti-VEGF) therapy",
+    "AKI in cancer: anticipate, recognise, find the cause",
+    "Direct infiltration and cancer-related GN",
+    "Nephrotoxicity of anticancer drugs",
+    "Electrolyte disorders in cancer",
+    "Hypercalcaemia of malignancy",
+    "Tumour lysis syndrome"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Introduction to kidney transplantation",
+   "sk": [
+    "Survival: transplant vs dialysis",
+    "Pre-emptive transplantation",
+    "Living vs deceased donation",
+    "Organ shortage and solutions",
+    "HLA matching and graft survival",
+    "Recipient evaluation",
+    "Immunosuppression",
+    "Rejection",
+    "Complications after transplantation"
+   ]
+  },
+  {
+   "c": "Nephrology",
+   "t": "Inherited (genetic) kidney diseases",
+   "sk": [
+    "ADPKD vs ARPKD: genes and inheritance",
+    "ADPKD: clinical and extrarenal features",
+    "ADPKD: ultrasound, CT and MRI",
+    "ADPKD: treatment",
+    "PKD: screening and intracranial aneurysms",
+    "Alport syndrome",
+    "Thin basement membrane nephropathy vs Alport",
+    "Fabry disease",
+    "Gitelman syndrome",
+    "Bartter syndrome",
+    "Liddle syndrome",
+    "Gitelman vs Bartter vs Liddle",
+    "Cystinuria",
+    "Hereditary renal tubular acidosis",
+    "Nephronophthisis",
+    "Primary hyperoxaluria",
+    "ADTKD",
+    "Inherited nephrotic syndrome",
+    "Tuberous sclerosis complex",
+    "Congenital anomalies of the lower urinary tract"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Introduction to pulmonology and bronchoscopy",
+   "sk": [
+    "Scope of pulmonology: structures and their diseases",
+    "History milestones of pulmonology",
+    "History of bronchoscopy",
+    "Subspecialties of pulmonology",
+    "Flexible vs rigid bronchoscopy",
+    "Bronchoscopy: diagnostic indications",
+    "Bronchoscopy in intubated patients: indications",
+    "Bronchoscopy: therapeutic indications",
+    "Bronchoscopy: contraindications",
+    "BAL, EBUS and medical thoracoscopy"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Respiratory history, examination and paraclinical exams",
+   "sk": [
+    "Respiratory history: presenting symptoms",
+    "Respiratory history: past, family, social and occupational",
+    "Inspection of the respiratory system",
+    "Digital clubbing",
+    "Respiratory causes of a raised JVP",
+    "Palpation: expansion, tactile fremitus, lymph nodes",
+    "Percussion notes",
+    "Auscultation: breath sounds and added sounds",
+    "Findings in common lung pathologies",
+    "Sputum: consistency, amount and colour",
+    "Basic paraclinical evaluation"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Cardinal respiratory symptoms: dyspnoea, haemoptysis, pleuritic pain",
+   "sk": [
+    "Dyspnoea: definition and mechanisms",
+    "Dyspnoea: mMRC scale",
+    "Dyspnoea: history, examination and work-up",
+    "Dyspnoea: acute vs chronic differential",
+    "Haemoptysis: definitions and massive haemoptysis",
+    "Haemoptysis: mechanisms",
+    "Haemoptysis: history, exam, work-up",
+    "Haemoptysis: differential and pseudo-haemoptysis",
+    "Haemoptysis: management",
+    "Pleuritic pain: mechanisms and features",
+    "Pleuritic pain: history, exam, work-up and differential",
+    "Pleuritic pain: red flags and management"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Cough: evaluation, differential and management",
+   "sk": [
+    "Cough reflex and phases",
+    "Complications of cough",
+    "Classification of cough by duration",
+    "Acute cough differential",
+    "Subacute cough differential",
+    "Chronic cough differential",
+    "Upper airway cough syndrome (UACS)",
+    "Clinical clues to the cause of cough",
+    "Chronic cough work-up",
+    "Chronic cough management",
+    "Non-specific cough treatments",
+    "Cough hypersensitivity syndrome and new drugs"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Lung function testing",
+   "sk": [
+    "Spirometry: what it is and why perform it",
+    "FEV1, FVC, ratio and other spirometry numbers",
+    "Lung volumes and capacities",
+    "Spirometry: preparation and manoeuvre",
+    "Spirometry quality control and unacceptable traces",
+    "Flow–volume and volume–time patterns",
+    "Obstructive vs restrictive pattern and causes",
+    "Bronchodilator response and reversibility",
+    "Spirometry: contraindications, side effects, limits",
+    "Peak flow and diurnal variation",
+    "Bronchoprovocation and exercise challenge",
+    "FeNO",
+    "Lung volumes: helium dilution vs plethysmography",
+    "DLCO: principle, decreased vs increased, grading",
+    "6-minute walk test",
+    "Oscillometry",
+    "CPET",
+    "Reading real spirometry reports (practice set)"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Chest radiology for respiratory medicine",
+   "sk": [
+    "Systematic CXR approach",
+    "CXR technical quality: rotation, inspiration, penetration",
+    "Key anatomical landmarks on CXR",
+    "Pleural effusion on CXR",
+    "Consolidation on CXR",
+    "Hyperinflation on CXR",
+    "Pneumothorax on CXR",
+    "CT vs HRCT",
+    "Clinical correlation of CXR findings",
+    "Red flags needing urgent imaging or referral",
+    "Common pitfalls in chest imaging"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Asthma",
+   "sk": [
+    "Asthma: definition",
+    "Confirming variable airflow limitation (GINA 2025)",
+    "Methacholine (bronchoprovocation) test",
+    "Asthma mimics",
+    "Asthma phenotypes",
+    "Assessing symptom control",
+    "Risk factors for exacerbations",
+    "Asthma severity",
+    "GINA Track 1: ICS-formoterol reliever",
+    "Inhaler choice and the 4Cs",
+    "Reviewing and adjusting treatment",
+    "Difficult-to-treat vs severe asthma",
+    "Type 2 inflammation and biologics",
+    "Severe asthma without Type 2 inflammation",
+    "Exacerbation severity in primary care",
+    "Treating an exacerbation in primary care",
+    "Discharge and follow-up after an exacerbation"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "COPD",
+   "sk": [
+    "COPD: definition (GOLD)",
+    "COPD risk factors",
+    "Alpha-1 antitrypsin deficiency",
+    "COPD etiotypes (GOLD taxonomy)",
+    "COPD pathogenesis",
+    "COPD pathophysiology",
+    "Chronic bronchitis vs emphysema",
+    "COPD history and examination",
+    "Investigations in COPD",
+    "CXR signs of hyperinflation",
+    "COPD differential diagnosis",
+    "GOLD assessment: grades and ABE groups",
+    "Initial and follow-up pharmacotherapy (GOLD)",
+    "When to use ICS in COPD",
+    "Exacerbation of COPD (ECOPD)",
+    "Managing ECOPD",
+    "Non-pharmacological management",
+    "Long-term oxygen therapy"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Cystic fibrosis and non-CF bronchiectasis",
+   "sk": [
+    "Cystic fibrosis: genetics",
+    "Cystic fibrosis: pathophysiology",
+    "Cystic fibrosis: clinical features and complications",
+    "Classic vs nonclassic CF",
+    "Diagnosing cystic fibrosis",
+    "Cystic fibrosis: treatment",
+    "Lung transplantation in CF",
+    "Bronchiectasis: definition and pathophysiology",
+    "Causes of bronchiectasis",
+    "Bronchiectasis: cause by location",
+    "Bronchiectasis: clinical features",
+    "Bronchiectasis work-up",
+    "Bronchiectasis: management",
+    "Primary ciliary dyskinesia and Kartagener",
+    "Rare causes of bronchiectasis",
+    "ABPA: overview",
+    "ABPA: diagnosis (ISHAM)",
+    "ABPA: treatment"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Pneumonia",
+   "sk": [
+    "Pneumonia: definitions by setting",
+    "CAP: causative organisms",
+    "CAP: risk factors and pathogenesis",
+    "CAP: diagnosis",
+    "CURB-65",
+    "ICU admission criteria for CAP (IDSA/ATS)",
+    "Microbiological testing in CAP (ATS/IDSA 2019)",
+    "Drug-resistant organism risk factors in CAP",
+    "Empirical treatment of inpatient CAP",
+    "Complications of pneumonia",
+    "Lung abscess",
+    "Lung abscess: management",
+    "Viral pneumonia",
+    "Viral pneumonia: treatment and complications",
+    "Fungal pneumonia: organisms and imaging",
+    "Fungal pneumonia: diagnosis and treatment",
+    "Vaccination in chronic lung disease",
+    "HAP and VAP",
+    "HAP/VAP: MDR risk and empirical therapy"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Tuberculosis and non-tuberculous mycobacteria",
+   "sk": [
+    "TB epidemiology",
+    "M. tuberculosis complex and the organism",
+    "TB transmission",
+    "TB pathogenesis and outcomes",
+    "Latent TB infection (LTBI)",
+    "Tuberculin skin test (Mantoux)",
+    "IGRAs",
+    "Primary TB",
+    "Post-primary TB",
+    "TB radiology",
+    "TB microbiology",
+    "NAAT (e.g. Xpert MTB/RIF)",
+    "Principles of TB treatment",
+    "TB regimens (WHO 2025)",
+    "Steroids in TB and LTBI treatment",
+    "NTM: overview and transmission",
+    "NTM species and Runyon groups",
+    "NTM lung disease: hosts and patterns",
+    "NTM lung disease: diagnosis (ATS/IDSA)",
+    "NTM treatment",
+    "TB vs NTM lung disease"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Pulmonary fibrosis",
+   "sk": [
+    "Exertional dyspnoea: initial differential",
+    "Clinical findings suggesting pulmonary fibrosis",
+    "Primary care work-up of suspected fibrosis",
+    "HRCT in pulmonary fibrosis",
+    "DPLD: terminology and classification",
+    "Finding the cause of DPLD",
+    "Lung function in DPLD",
+    "Idiopathic interstitial pneumonias",
+    "Diagnosis of IIP: MDT and biopsy",
+    "Idiopathic pulmonary fibrosis",
+    "IPF management",
+    "Lung transplantation in IPF"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Sarcoidosis",
+   "sk": [
+    "Erythema nodosum",
+    "Bilateral hilar lymphadenopathy: differential",
+    "Sarcoidosis: definition and granulomas",
+    "Sarcoidosis vs TB: tests",
+    "Baseline investigations once sarcoidosis is diagnosed",
+    "Extrapulmonary sarcoidosis",
+    "Radiological staging of pulmonary sarcoidosis",
+    "Treatment of sarcoidosis",
+    "Prognosis and monitoring"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Lung disease in connective tissue diseases",
+   "sk": [
+    "Pulmonary manifestations of CTDs",
+    "RA-associated ILD",
+    "Systemic sclerosis ILD",
+    "SSc: PAH screening and treatment",
+    "SLE: pulmonary involvement",
+    "Acute lupus pneumonitis and DAH",
+    "Shrinking lung syndrome",
+    "Other CTDs",
+    "Serology in CTD-ILD",
+    "PFTs and HRCT in CTD-ILD",
+    "HRCT patterns: UIP, NSIP, OP",
+    "Bronchoscopy, biopsy and MDT",
+    "Treatment of CTD-ILD",
+    "Monitoring therapy"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Pleural disease, pneumothorax, diaphragm and mediastinum",
+   "sk": [
+    "Normal pleura and pleural fluid",
+    "Mechanisms of pleural effusion",
+    "Thoracentesis",
+    "Pleural fluid tests",
+    "Light's criteria (exudate if any)",
+    "Interpreting pleural fluid",
+    "Special tests for exudates",
+    "Malignant pleural effusion",
+    "Parapneumonic effusion and empyema",
+    "Contents of the pleural space",
+    "Chest tubes",
+    "Pneumothorax: types and epidemiology",
+    "Pneumothorax: clinical and imaging",
+    "Pneumothorax management (BTS 2023)",
+    "Mediastinal compartments and masses",
+    "Anterior mediastinal tumours",
+    "Posterior and middle mediastinal masses",
+    "Asbestos-related pleural disease",
+    "Diaphragm disorders"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Pulmonary hypertension",
+   "sk": [
+    "Definition of pulmonary hypertension",
+    "WHO classification of PH",
+    "Epidemiology of PH",
+    "Group 1 PAH: causes",
+    "Groups 2–5: causes",
+    "Symptoms and signs of PH",
+    "Echocardiography in PH",
+    "Diagnostic work-up of PH",
+    "Differential diagnosis of PH symptoms",
+    "General and supportive treatment",
+    "PAH-specific drugs",
+    "Treatment of groups 2–5",
+    "Prognosis markers in PAH (low risk)"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Sleep-disordered breathing",
+   "sk": [
+    "Normal sleep stages (AASM)",
+    "Respiratory event definitions",
+    "OSA syndrome diagnosis and severity",
+    "OSA pathophysiology",
+    "OSA risk factors and associations",
+    "OSA epidemiology",
+    "OSA symptoms",
+    "OSA examination and scores",
+    "OSA complications and work-up",
+    "Obesity hypoventilation syndrome",
+    "OHS treatment",
+    "Central sleep apnea"
+   ]
+  },
+  {
+   "c": "Respiratory",
+   "t": "Introduction to lung transplantation",
+   "sk": [
+    "Types of transplantation",
+    "History of lung transplantation",
+    "Epidemiology and survival",
+    "General criteria for lung transplant",
+    "Indications by disease",
+    "Timing of listing: COPD",
+    "Timing of listing: IPF and CF",
+    "Timing of listing: PAH",
+    "Absolute contraindications",
+    "Relative contraindications",
+    "Pre-transplant evaluation",
+    "Donors",
+    "Immunosuppression",
+    "Immediate and early complications",
+    "Intermediate complications",
+    "Chronic lung allograft dysfunction (CLAD)",
+    "Late complications",
+    "Prophylaxis after lung transplant"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Clinical approach to the cardiac patient",
+   "sk": [
+    "Chest pain: characterisation and cardiac vs non-cardiac features",
+    "Acute coronary syndrome: red flags in a chest pain history",
+    "Dyspnoea in heart failure: types and NYHA classification",
+    "Syncope: cardiac causes and history",
+    "Oedema and intermittent claudication: cardiac vs vascular features",
+    "Other cardiac symptoms: cyanosis, cough, haemoptysis, fatigue",
+    "Cardiovascular examination: inspection, vitals and JVP",
+    "Cardiovascular examination: precordial palpation and auscultation",
+    "Heart murmurs: description, radiation and manoeuvres",
+    "Peripheral examination and pitting oedema grading"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "The electrocardiogram",
+   "sk": [
+    "ECG paper and heart rate calculation",
+    "Normal ECG: waves, segments and intervals",
+    "ECG leads and the territories they view",
+    "Mean QRS axis: normal range, estimation and causes of deviation",
+    "Sinus rhythm criteria and systematic ECG interpretation",
+    "Atrial enlargement on ECG",
+    "Ventricular hypertrophy: LVH and RVH criteria",
+    "SA and AV conduction blocks",
+    "Bundle branch blocks: LBBB vs RBBB",
+    "Fascicular blocks: LAFB vs LPFB",
+    "Ectopic beats: PACs vs PVCs",
+    "Wolff-Parkinson-White (ventricular pre-excitation)",
+    "ECG in myocardial ischaemia and infarction",
+    "T wave and ST depression differentials"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Diagnostic examinations in cardiology",
+   "sk": [
+    "Exercise ECG (treadmill stress test): indications, contraindications, limits",
+    "Choosing a test in suspected CAD (pre-test probability and appropriate use)",
+    "Echocardiography: TTE, TEE and other modes",
+    "Stress echocardiography",
+    "Nuclear perfusion imaging, cardiac CT and calcium score",
+    "Cardiac MRI and stress CMR",
+    "Stepwise diagnostic pathway in cardiology",
+    "Right heart catheterisation (Swan-Ganz)",
+    "Left heart catheterisation and invasive coronary angiography",
+    "Endomyocardial biopsy and electrophysiology study",
+    "PCI and transcatheter valve procedures",
+    "Catheter ablation",
+    "Mechanical circulatory support: IABP, Impella, ECMO, VAD"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "BP measurement and hypertension",
+   "sk": [
+    "Blood pressure: physiology and Korotkoff-based measurement",
+    "Office BP measurement: standardised technique",
+    "Out-of-office BP: ABPM vs HBPM",
+    "Hypertension phenotypes: definitions",
+    "BP classification: ESH 2023 vs ESC 2024 vs ACC/AHA",
+    "ESH 2023 hypertension staging and risk",
+    "SCORE2 family of risk models",
+    "ESH 2023: when to start drug treatment",
+    "ESC 2024: screening, treatment thresholds and targets",
+    "Secondary hypertension: red flags and screening tests",
+    "Lifestyle interventions for hypertension",
+    "Antihypertensive drug algorithm (ESH 2023 / ESC 2024)",
+    "Resistant hypertension: management",
+    "Antihypertensive drug classes: mechanisms and adverse effects",
+    "Hypertension in pregnancy and in acute stroke"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Coronary artery disease",
+   "sk": [
+    "Coronary artery disease and myocardial ischaemia: definitions and mechanisms",
+    "SCORE2 and SCORE2-OP: total CV risk estimation",
+    "CV risk factors: ATP III classification",
+    "Metabolic syndrome: criteria (ATP III)",
+    "Atherosclerosis: pathogenesis",
+    "Vulnerable vs stable plaque",
+    "Chronic coronary syndromes: definition and diagnostic pathway (ESC 2024)",
+    "Chronic coronary syndromes: guideline-directed therapy",
+    "Revascularisation in CCS: CABG vs PCI",
+    "Acute coronary syndromes: classification and universal definition of MI",
+    "Acute MI: presentation, examination and differential",
+    "ECG and biomarkers in acute MI",
+    "STEMI: reperfusion strategy and timings",
+    "NSTE-ACS: hs-cTn algorithm and timing of invasive strategy",
+    "ACS: antithrombotic therapy (ESC 2023)",
+    "MINOCA: definition, causes and work-up",
+    "Secondary prevention after ACS and lipid targets",
+    "Smoking cessation"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Acute heart failure",
+   "sk": [
+    "Acute heart failure: definition and epidemiology",
+    "Pathophysiology of congestion in AHF",
+    "Clinical findings of congestion by organ",
+    "Haemodynamic profiles in AHF (warm/cold, wet/dry)",
+    "Natriuretic peptides in diagnosis of AHF",
+    "Cardiogenic shock: definition and SCAI stages",
+    "Imaging in AHF: chest X-ray and lung ultrasound",
+    "Mechanical complications of MI causing cardiogenic shock",
+    "Mechanical circulatory support and advanced therapies"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Chronic heart failure",
+   "sk": [
+    "Heart failure: definition and LVEF-based classification",
+    "Heart failure: acute vs chronic, staging and NYHA class",
+    "Heart failure: aetiology and pathophysiology",
+    "Heart failure: symptoms and signs",
+    "Chronic heart failure: diagnostic algorithm",
+    "HFrEF: foundational drug therapy (four pillars)",
+    "HFmrEF and HFpEF: drug therapy",
+    "Chronic heart failure: lifestyle and additional therapy",
+    "Heart failure: ICD and CRT indications"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Cardiomyopathies",
+   "sk": [
+    "Cardiomyopathies: definition and main categories",
+    "Phenotype-based diagnostic workup: clues to specific aetiology",
+    "Dilated cardiomyopathy: aetiology and pathophysiology",
+    "Dilated cardiomyopathy: clinical features and investigations",
+    "Dilated cardiomyopathy: management and ICD indications",
+    "Hypertrophic cardiomyopathy: diagnostic criteria",
+    "Hypertrophic cardiomyopathy: epidemiology, genetics and pathophysiology",
+    "Hypertrophic cardiomyopathy: symptoms and examination",
+    "Hypertrophic cardiomyopathy: ECG and echocardiography",
+    "Hypertrophic cardiomyopathy: management",
+    "Hypertensive heart disease vs hypertrophic cardiomyopathy",
+    "Restrictive cardiomyopathy",
+    "Arrhythmogenic right ventricular cardiomyopathy (ARVC)",
+    "LV non-compaction (hypertrabeculation)",
+    "Takotsubo (stress) cardiomyopathy",
+    "Takotsubo cardiomyopathy: treatment"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Myopericardial syndromes",
+   "sk": [
+    "Inflammatory myopericardial syndrome (IMPS): concept and spectrum",
+    "IMPS: diagnostic criteria and classification (2025 ESC)",
+    "Myocarditis: aetiology and mechanisms",
+    "Myocarditis: clinical stages",
+    "Myocarditis: four clinical presentations",
+    "Myocarditis: diagnostic workup",
+    "Myocarditis: management",
+    "Myocarditis: prognosis and follow-up",
+    "Pericardium and forms of pericarditis",
+    "Acute pericarditis: clinical features, diagnosis and ECG",
+    "Pericarditis vs STEMI vs early repolarisation on ECG",
+    "Pericarditis: clinical clues (red flags) and differential on ECG",
+    "Pericarditis: risk stratification and triage (2025 ESC)",
+    "Cardiac tamponade: pathophysiology, signs and diagnosis",
+    "Constrictive pericarditis",
+    "Constrictive pericarditis vs restrictive cardiomyopathy: haemodynamics",
+    "Constriction vs tamponade",
+    "Acute and recurrent pericarditis: drug treatment (2025 ESC)",
+    "Pericardial interventions"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Valvular heart disease",
+   "sk": [
+    "Valvular heart disease: auscultation areas, heart sounds and murmur grading",
+    "Murmurs: timing, shape and when to order echocardiography",
+    "Prosthetic heart valves and antithrombotic therapy",
+    "Aortic stenosis: causes and pathophysiology",
+    "Aortic stenosis: symptoms and examination",
+    "Aortic stenosis: investigations and severity grading",
+    "Aortic stenosis: management (SAVR vs TAVI)",
+    "Aortic regurgitation: causes, pathophysiology and presentation",
+    "Aortic regurgitation: examination signs",
+    "Aortic regurgitation: investigations, severity and indications for surgery",
+    "Mitral stenosis: cause, pathophysiology and symptoms",
+    "Mitral stenosis: examination, investigations and severity",
+    "Mitral stenosis: management",
+    "Mitral regurgitation: causes, classification and presentation",
+    "Mitral regurgitation: examination, investigations and severity",
+    "Mitral regurgitation: indications and treatment",
+    "Tricuspid regurgitation and tricuspid stenosis"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Aortic disease",
+   "sk": [
+    "Atheromatous disease of the aorta: grading and treatment",
+    "Aortic aneurysm: definition, morphology and classification",
+    "Aortic aneurysm: rupture risk factors and repair thresholds",
+    "Aortic aneurysm repair: EVAR/TEVAR vs open surgical repair",
+    "Acute aortic syndromes: list and aortic dissection pathophysiology",
+    "Aortic dissection: Stanford and DeBakey classification",
+    "Aortic dissection: clinical presentation, examination and differential diagnosis",
+    "Aortic dissection: imaging",
+    "Aortic dissection: emergency management",
+    "Aortic dissection: prognosis and long-term care"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Supraventricular and ventricular tachyarrhythmias",
+   "sk": [
+    "Tachyarrhythmias: mechanisms of arrhythmogenesis",
+    "Supraventricular tachycardias: definition and ESC 2019 classification",
+    "Sinus tachycardia and inappropriate sinus tachycardia",
+    "Premature atrial complexes (PACs): ECG features",
+    "Focal and multifocal atrial tachycardia",
+    "Atrial flutter: mechanism, ECG and management",
+    "Atrial fibrillation: ECG, types and treatment principles",
+    "AVNRT: mechanism, ECG and treatment",
+    "WPW and AVRT: ECG and management",
+    "Premature ventricular contractions (PVCs): ECG, prognosis and treatment",
+    "Ventricular tachycardia: ECG criteria and treatment",
+    "Torsades de pointes, long QT and ventricular fibrillation",
+    "Wide QRS complex tachycardia: VT vs SVT with aberrancy",
+    "Tachyarrhythmia diagnosis: stepwise ECG approach",
+    "Work-up of SVT and VT"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Atrial fibrillation",
+   "sk": [
+    "Atrial fibrillation: risk factors, impact and pathophysiology",
+    "Atrial fibrillation: ECG diagnosis and screening",
+    "Atrial fibrillation: temporal classification and mEHRA symptom score",
+    "Atrial fibrillation: diagnostic work-up",
+    "AF-CARE pathway (2024 ESC)",
+    "Atrial fibrillation: comorbidity and risk factor targets (C of AF-CARE)",
+    "Atrial fibrillation: stroke risk stratification and indication for anticoagulation",
+    "Oral anticoagulants in AF: VKA vs DOAC",
+    "Atrial fibrillation: bleeding risk and anticoagulant reversal",
+    "Left atrial appendage occlusion in AF",
+    "Atrial fibrillation: rate control",
+    "Atrial fibrillation: cardioversion",
+    "Atrial fibrillation: antiarrhythmic drugs for rhythm control",
+    "Catheter ablation for atrial fibrillation",
+    "Atrial fibrillation with ACS/PCI: antithrombotic therapy"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Bradyarrhythmias and pacemakers",
+   "sk": [
+    "Cardiac conduction system and autonomic innervation: anatomy and physiology",
+    "Automaticity and escape rhythms",
+    "Sinus node dysfunction / sick sinus syndrome: definition, ECG forms, causes",
+    "Sinoatrial exit block: degrees and ECG",
+    "Tachy-brady syndrome and chronotropic incompetence",
+    "Carotid sinus hypersensitivity and reflex syncope",
+    "Sinus node disease: diagnosis and management",
+    "AV block: classification, ECG, causes and pacing",
+    "Severe acute bradycardia: emergency management",
+    "ESC approach to evaluating suspected bradycardia",
+    "Pacemaker hardware: generator, leads, fixation, unipolar vs bipolar",
+    "Pacemaker code (NBG) and pacing modes",
+    "Pacemaker complications and pacemaker syndrome",
+    "Paced ECG morphology, fusion beats and newer pacing"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Genetic arrhythmogenic syndromes",
+   "sk": [
+    "Channelopathies and sudden death in the young: overview",
+    "Long QT syndrome: genetics, genotype-specific features and diagnosis",
+    "Long QT syndrome: treatment",
+    "Brugada syndrome: genetics, ECG, diagnosis and management",
+    "Catecholaminergic polymorphic VT (CPVT)",
+    "WPW syndrome: accessory pathways, ECG and risk",
+    "Asymptomatic WPW pattern: risk-stratification algorithm"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Antiarrhythmic medications",
+   "sk": [
+    "Vaughan Williams classification overview",
+    "Class I subclasses (Ia, Ib, Ic)",
+    "Class I drugs: key adverse effects",
+    "Class II: beta-blockers",
+    "Class III: potassium channel blockers",
+    "Class IV: calcium channel blockers",
+    "Other antiarrhythmics and class-wide safety"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Adult congenital heart disease",
+   "sk": [
+    "Adult congenital heart disease: long-term sequelae, challenges and work-up",
+    "Atrial septal defect: types and clinical features",
+    "Atrial septal defect: indications for closure",
+    "Patent foramen ovale: associations, risk assessment and closure",
+    "Ventricular septal defect: types, pathophysiology and examination",
+    "Ventricular septal defect: indications for closure (ESC 2020)",
+    "Patent ductus arteriosus: physiology, features and management",
+    "Eisenmenger syndrome: pathophysiology, features and management",
+    "Pulmonary stenosis: classification, features and treatment",
+    "Tetralogy of Fallot: anatomy, presentation and treatment",
+    "Coarctation of the aorta: features and treatment",
+    "Transposition of the great arteries (D-TGA and ccTGA)"
+   ]
+  },
+  {
+   "c": "Cardiology",
+   "t": "Clinical cases in cardiology",
+   "sk": [
+    "Anterior STEMI: diagnosis and management (case-based)",
+    "Atrial fibrillation: recognition and long-term goals (case-based)",
+    "Chronic coronary syndrome: stable angina work-up (case-based)",
+    "Wolff-Parkinson-White syndrome and pre-excited AF (case-based)",
+    "Acute cardiogenic pulmonary oedema and HFrEF (case-based)",
+    "Acute pericarditis (case-based)",
+    "Severe aortic stenosis (case-based)",
+    "Tetralogy of Fallot (case-based)",
+    "Coarctation of the aorta (case-based)",
+    "Atrial septal defect (case-based)",
+    "Congenital long QT syndrome (case-based)",
+    "AVNRT: ECG, mechanism and management (case-based)",
+    "Hypertension per 2024 ESC (case-based)",
+    "Complete heart block: recognition and management (case-based)",
+    "Type A aortic dissection (case-based)"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Introduction to anaesthesia",
+   "sk": [
+    "Anaesthesia: definition and goals",
+    "Three phases of anaesthesia",
+    "History of anaesthesia: milestones",
+    "Continuum of depth of sedation",
+    "General anaesthesia: overview",
+    "Regional anaesthesia: overview",
+    "Training, subspecialties and duties of an anaesthesiologist",
+    "Teamwork and crew resource management in the OR"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Preoperative assessment",
+   "sk": [
+    "Goals of preoperative assessment",
+    "ASA physical status classification",
+    "Surgery-related cardiac risk categories",
+    "Functional capacity: metabolic equivalents (METs)",
+    "El-Ganzouri Risk Index (EGRI) for difficult airway",
+    "History and examination in preoperative assessment",
+    "Pacemakers and ICDs perioperatively",
+    "House medication and premedication",
+    "Preoperative laboratory testing and imaging",
+    "Preoperative fasting recommendations",
+    "Choice of anaesthesia and day-of-surgery pathway"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Airway management",
+   "sk": [
+    "Upper airway anatomy: nose, pharynx, larynx",
+    "Laryngeal innervation",
+    "Upper airway obstruction",
+    "Laryngospasm",
+    "Lower airway anatomy",
+    "Airway assessment: goals and induction complications",
+    "Facemask airway",
+    "Supraglottic airway devices (SAD/LMA)",
+    "Endotracheal intubation: indications and principles",
+    "ASA difficult airway algorithm (intubation after induction)",
+    "Technique of direct laryngoscopy",
+    "Awake and fibreoptic intubation",
+    "Front-of-neck (percutaneous/surgical) airway",
+    "Jet ventilation",
+    "Complications of airway management and extubation"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Anaesthetic machine and monitoring",
+   "sk": [
+    "Anaesthesia machine: components and safety standards",
+    "Breathing systems and fresh gas flow",
+    "CO2 absorption",
+    "Medical gases, sources and regulators",
+    "Vaporisers and ventilators",
+    "Ventilator alarms and troubleshooting (DOPES)",
+    "ECG and pulse oximetry",
+    "Hypoxaemia, hypercapnia and the A-a gradient",
+    "Waveform capnography",
+    "Blood pressure monitoring",
+    "Central venous and pulmonary artery catheters",
+    "Echo, temperature, neuromuscular, BIS and renal monitoring",
+    "Machine checklist, paediatric and geriatric considerations"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "General anaesthesia",
+   "sk": [
+    "Types of anaesthesia",
+    "4 (+1) basic components of general anaesthesia and drug classes",
+    "Guedel stages of anaesthesia (as taught)",
+    "Preparation and team time-out",
+    "Important anaesthesia drugs",
+    "Inhalational induction",
+    "Intravenous induction sequence",
+    "Maintenance of general anaesthesia",
+    "Emergence and extubation criteria",
+    "PACU and postoperative planning",
+    "Aspiration",
+    "PONV and the Apfel score",
+    "Awareness and delirium",
+    "Informed consent: further complications"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Regional anaesthesia",
+   "sk": [
+    "Types of regional anaesthesia",
+    "Benefits of neuraxial/regional anaesthesia",
+    "Spinal anatomy relevant to neuraxial block",
+    "Epidural vs spinal anaesthesia",
+    "Nerve fibre types and sensitivity to block",
+    "Physiological effects of neuraxial block",
+    "Contraindications to neuraxial block",
+    "Indications and positioning for neuraxial block",
+    "Caudal epidural",
+    "Assessing block: Bromage scale and test dose",
+    "High and total spinal block",
+    "Cardiac arrest and subdural injection during neuraxial block",
+    "Post-dural puncture headache",
+    "Neurological injury, haematoma, infection",
+    "LAST: features and management",
+    "Peripheral nerve block safety and brachial plexus anatomy",
+    "Brachial plexus blocks",
+    "Lower limb and truncal blocks"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Pharmacology of anaesthesia",
+   "sk": [
+    "Components and goals of general anaesthesia",
+    "Propofol: profile, dose and adverse effects",
+    "Etomidate: profile, dose and adverse effects",
+    "Ketamine: profile, uses and adverse effects",
+    "Barbiturates (methohexital, thiopental)",
+    "Opioids in anaesthesia and naloxone",
+    "Benzodiazepines, remimazolam, flumazenil and dexmedetomidine",
+    "Multimodal analgesia (non-opioid components)",
+    "Neuromuscular blocking agents: mechanism and suxamethonium",
+    "Non-depolarising NMBAs, monitoring and reversal",
+    "Inhaled anaesthetics and MAC",
+    "Nitrous oxide",
+    "Malignant hyperthermia"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Local anaesthetics and systemic toxicity",
+   "sk": [
+    "Local anaesthetics: mechanism of action",
+    "Differential blockade",
+    "Structure, esters vs amides and pKa",
+    "Common LAs: onset, duration and maximum doses",
+    "Dose calculation",
+    "Systemic absorption, adrenaline and drug-specific toxicity",
+    "LAST: risk factors and prevention",
+    "LAST: clinical features",
+    "LAST: immediate management and modified ACLS",
+    "Lipid emulsion 20% dosing"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Perioperative fluid management and blood transfusion",
+   "sk": [
+    "Assessing perioperative volume status",
+    "Choice of IV fluid",
+    "Maintenance, blood loss estimation and goal-directed therapy",
+    "Intraoperative hypotension approach",
+    "Patient blood management and preoperative anaemia",
+    "Red cell transfusion thresholds and dosing",
+    "Blood components: plasma, platelets, fibrinogen",
+    "Major haemorrhage management",
+    "Transfusion complications, TRALI vs TACO and massive transfusion"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Post-anaesthesia care unit (PACU)",
+   "sk": [
+    "PACU: purpose, requirements and staffing",
+    "Transfer, handover and first assessment",
+    "PACU hypoxaemia",
+    "Airway obstruction, hypoventilation and residual block",
+    "Atelectasis and non-invasive support",
+    "PACU circulation problems",
+    "Hypothermia, shivering and low urine output",
+    "Pain, PONV, agitation and delirium",
+    "Delayed emergence and chest pain",
+    "Escalation and discharge criteria (Aldrete)"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Acute and chronic pain management",
+   "sk": [
+    "Definition of pain and pain vs nociception",
+    "Classification of pain by time course and mechanism",
+    "Pain pathway: transduction to descending modulation",
+    "Sensitisation",
+    "Pain assessment",
+    "Why acute postoperative pain control matters and who is at risk",
+    "Multimodal postoperative analgesia",
+    "Opioid-tolerant patients and opioid respiratory depression",
+    "Chronic postsurgical pain and chronic pain classification",
+    "Neuropathic and nociplastic pain recognition",
+    "Chronic pain management and referral"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Anaesthesia emergencies",
+   "sk": [
+    "Anaesthetic crisis: the first 60 seconds",
+    "Sudden intraoperative hypotension: differential and actions",
+    "Intraoperative bradycardia and tachyarrhythmia",
+    "Cardiac arrest in theatre",
+    "Perioperative anaphylaxis: recognition and treatment",
+    "Laryngospasm vs bronchospasm",
+    "Sudden rise in airway pressure: approach",
+    "CICO and emergency front-of-neck access",
+    "Aspiration, tension pneumothorax and PE under anaesthesia",
+    "Malignant hyperthermia",
+    "Local anaesthetic systemic toxicity (LAST)",
+    "Hyperkalaemia and hypoglycaemia in theatre",
+    "Delayed emergence and postoperative respiratory depression",
+    "Oxygen supply/ventilator failure and OR fire",
+    "Major intraoperative bleeding"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Anaesthesia in special surgeries",
+   "sk": [
+    "Four special settings and their priorities",
+    "Day-case surgery: patient selection",
+    "Day-case anaesthetic technique, PONV and discharge",
+    "Day-case patient with OSA: discharge criteria",
+    "Trauma: preparation and induction agents",
+    "Damage-control resuscitation",
+    "Trauma situations that change the plan; monitoring",
+    "Traumatic causes of shock and potential blood loss (figure)",
+    "ICP, CPP and Monro–Kellie",
+    "Neuroanaesthesia: craniotomy goals, ventilation and emergence",
+    "Positioning injuries by position",
+    "Upper-limb nerve and prone precautions; positioning checklist"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Special considerations: obstetric, paediatric and geriatric anaesthesia",
+   "sk": [
+    "Pregnancy: cardiovascular and respiratory changes and implications",
+    "Obstetric aspiration risk and general anaesthesia for caesarean",
+    "Neuraxial anaesthesia in obstetrics and spinal hypotension",
+    "Preeclampsia/HELLP and thrombocytopenia for neuraxial",
+    "Postpartum haemorrhage (anaesthetic view)",
+    "Paediatric physiology and airway",
+    "Paediatric induction, fasting, fluids and temperature",
+    "Paediatric airway and postoperative problems",
+    "Geriatric anaesthesia: frailty, physiology and drugs",
+    "Geriatric intraoperative care, delirium and analgesia"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Anaesthesia clinical scenarios",
+   "sk": [
+    "Perioperative mental model",
+    "Scenario 1: obese patient with possible OSA and previous difficult intubation",
+    "Hypotension after induction",
+    "Scenario 2: unexpected difficult airway",
+    "Scenario 3: penetrating trauma and haemorrhage",
+    "Blood products (figure)",
+    "Scenario 4: hip fracture in an older patient",
+    "Scenario 5: caesarean spinal hypotension then PPH",
+    "Scenario 6: paediatric laryngospasm after tonsillectomy",
+    "Scenario 7: LAST during brachial plexus block",
+    "Scenario 8: high airway pressure after turning prone"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Advanced cardiac life support",
+   "sk": [
+    "Cardiac arrest epidemiology",
+    "BLS: check, call, CPR & AED",
+    "High-quality chest compressions and rescue breaths",
+    "BLS vs ACLS",
+    "ALS algorithm (ERC adult)",
+    "Shockable rhythms: defibrillation and drugs",
+    "Non-shockable rhythms: PEA and asystole",
+    "Reversible causes: 4 H's and 4 T's",
+    "High-performance resuscitation team",
+    "Waveform capnography in CPR",
+    "Post-ROSC care",
+    "Stopping CPR, prolonged CPR and E-CPR"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Hypoxaemia, oxygen delivery and non-invasive ventilation",
+   "sk": [
+    "Hypoxaemia vs hypoxia: definitions and types of hypoxia",
+    "Grades of hypoxaemia and the effect of age",
+    "Physiological causes of hypoxaemia by A-a gradient",
+    "Alveolar gas equation and A-a gradient",
+    "V/Q mismatch, dead space and shunt",
+    "Diffusion defect",
+    "Oxygen as a drug: principles and harms of over-oxygenation",
+    "Nasal cannula",
+    "Simple face mask (Hudson)",
+    "Venturi (air-entrainment) mask",
+    "Non-rebreather (reservoir) mask",
+    "Adult oxygen therapy escalation and target saturations",
+    "High-flow nasal oxygen (HFNO/HFNC)",
+    "NIV: effects, advantages, disadvantages and complications",
+    "NIV: contraindications and evidence base",
+    "CPAP vs BiPAP: settings and cautions"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Respiratory failure in the ICU",
+   "sk": [
+    "Respiratory failure: definition and types 1-4",
+    "Hypoxaemic (type 1) failure: mechanisms and A-a gradient",
+    "Hypercapnic (type 2) failure: mechanisms",
+    "Causes of hypoventilation (pump failure)",
+    "Type 3 (peri-operative) respiratory failure",
+    "Clinical features and evaluation of acute respiratory failure",
+    "Lung ultrasound signs",
+    "ARDS: definition, epidemiology and Berlin criteria",
+    "ARDS: new global definition",
+    "ARDS: causes",
+    "ARDS: pathophysiology and stages",
+    "ARDS: lung-protective ventilation",
+    "ARDS: prone positioning, other strategies and ECMO"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Arterial blood gas interpretation",
+   "sk": [
+    "What an ABG measures and why arterial blood",
+    "Modified Allen test",
+    "ABG sampling procedure (radial)",
+    "Arterial puncture sites",
+    "pH, [H+] and basic acid-base definitions",
+    "Henderson-Hasselbalch and the bicarbonate buffer",
+    "Normal ABG values",
+    "Step-wise ABG interpretation (steps 1-7)",
+    "Respiratory acidosis and alkalosis: causes",
+    "Anion gap and causes of metabolic acidosis",
+    "Metabolic alkalosis: causes",
+    "Compensation rules"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Shock (ICU)",
+   "sk": [
+    "Shock: definition and oxygen delivery physiology",
+    "Clinical signs and diagnosis of shock",
+    "Determinants of blood pressure and haemodynamic monitoring",
+    "Classification of shock: the four types and their causes",
+    "Hypovolaemic shock: haemodynamic profile and management",
+    "ATLS classes of haemorrhagic shock",
+    "Cardiogenic shock: causes, profile, diagnosis and management",
+    "Sepsis and septic shock: definitions and scores",
+    "Septic shock: haemodynamic profile",
+    "Surviving Sepsis Campaign Hour-1 bundle",
+    "Obstructive shock: pulmonary embolism",
+    "Obstructive shock: cardiac tamponade",
+    "Bedside approach to the shocked patient (CO/SvO2, CVP and echo)"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Pulmonary embolism",
+   "sk": [
+    "PE: definition and epidemiology",
+    "VTE risk factors: strong, moderate and weak",
+    "PE: pathophysiology",
+    "PE: clinical features, CXR and ECG",
+    "Clinical probability: Wells and revised Geneva scores",
+    "D-dimer in suspected PE",
+    "Diagnostic algorithms: stable and unstable suspected PE",
+    "Imaging in PE: echo, CTPA, V/Q and leg ultrasound",
+    "PE prognostic scores: PESI and sPESI",
+    "ESC early mortality risk classes in acute PE",
+    "Risk-adapted management of acute PE",
+    "High-risk PE: treatment and RV failure support",
+    "Thrombolysis: regimens and contraindications",
+    "Anticoagulation in PE: drugs, doses and duration",
+    "Heparin and LMWH pharmacology"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Severe pancreatitis and nutrition in the ICU",
+   "sk": [
+    "Acute pancreatitis: epidemiology and pathophysiology",
+    "Acute pancreatitis: diagnostic criteria and enzymes",
+    "Acute pancreatitis: imaging",
+    "Acute pancreatitis: clinical features",
+    "Revised Atlanta classification of acute pancreatitis",
+    "Acute pancreatitis: causes",
+    "Acute pancreatitis: severity scores",
+    "CT severity index (Balthazar)",
+    "Acute pancreatitis: fluid resuscitation and supportive care",
+    "Acute pancreatitis: antibiotics",
+    "Acute pancreatitis: ERCP and surgery",
+    "Mistakes in acute pancreatitis management and complications",
+    "Nutrition in acute pancreatitis: options",
+    "ICU nutrition: metabolism, timing and assessment",
+    "ICU nutrition: requirements and goals",
+    "Enteral nutrition: routes, modes and formulas",
+    "Enteral nutrition: advantages, disadvantages and complications",
+    "Parenteral nutrition: indications, composition and complications",
+    "ICU nutrition protocol"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Fever in the ICU, ICU infections and sepsis",
+   "sk": [
+    "Fever: definition, mechanism and measurement",
+    "Fever vs hyperthermia",
+    "Fever in the ICU: definition and approach",
+    "Fever patterns and Faget sign",
+    "Malignant hyperthermia",
+    "Malignant hyperthermia: acute treatment",
+    "Neuroleptic malignant syndrome",
+    "Serotonin syndrome and endocrine hyperthermia",
+    "Ventilator-associated pneumonia: definition and diagnosis",
+    "VAP: pathogenesis and organisms",
+    "VAP: treatment and prevention",
+    "Catheter-related bloodstream infection (CLABSI/CRBSI)",
+    "CLABSI: treatment and prevention",
+    "Clostridioides difficile infection in the ICU",
+    "Sepsis definitions (Sepsis-3), qSOFA and SIRS",
+    "Sepsis: pathophysiology and organ dysfunction",
+    "Sepsis: work-up and Surviving Sepsis bundles"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Hypothermia and heat stroke",
+   "sk": [
+    "Heat stroke: definition, types and epidemiology",
+    "Heat stroke: risk factors",
+    "Heat stroke: pathophysiology",
+    "Heat stroke: clinical features and diagnosis",
+    "Heat stroke: cooling and emergency treatment",
+    "Heat stroke: ICU management of complications",
+    "Hypothermia: definition, types and causes",
+    "Hypothermia: staging",
+    "Hypothermia: rewarming and management",
+    "Hypothermia: arrhythmias and cardiac arrest"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Common bedside procedures in the ICU I",
+   "sk": [
+    "Common ICU bedside procedures",
+    "Central venous catheter: indications and sites",
+    "CVC: landmarks",
+    "CVC: contraindications, asepsis and technique",
+    "CVC: complications",
+    "Venous air embolism",
+    "Central line dwell times and PICC",
+    "Tracheostomy: indications and timing",
+    "Percutaneous dilatational tracheostomy: criteria and contraindications",
+    "Tracheostomy: tubes, complications and decannulation"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Common bedside procedures in the ICU II",
+   "sk": [
+    "CVP monitoring: uses and influences",
+    "CVP waveform",
+    "Pressure transducer: optimal measurement",
+    "SvO2/ScvO2",
+    "Arterial line: sites, indications and Allen test",
+    "Arterial waveform and damping",
+    "Pulse pressure variation and abnormal arterial waveforms",
+    "Arterial line: removal and complications"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Neuro-ICU emergencies",
+   "sk": [
+    "Neurological exam in the ICU: 5 parts",
+    "Altered mental status / coma: causes",
+    "Coma: physical examination",
+    "Ischaemic stroke syndromes: MCA, ACA, PCA",
+    "Vertebrobasilar stroke and TIA",
+    "Haemorrhagic stroke",
+    "Acute stroke: general treatment",
+    "Thrombolysis for ischaemic stroke: checklist",
+    "Seizures: background and first-seizure work-up",
+    "Breakthrough seizure: causes",
+    "Status epilepticus: definition and drug ladder",
+    "Closed head injury: types",
+    "Head injury management and raised ICP / herniation",
+    "Meningitis",
+    "Guillain-Barré syndrome and myasthenic crisis"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Critical care and respiratory OSCE session",
+   "sk": [
+    "OSCE history station: structured introduction",
+    "OSCE communication skills",
+    "OSCE examination station: principles",
+    "Giving information and handover (SBAR)",
+    "ABG: normal values",
+    "ABG: systematic interpretation",
+    "Type 1 vs type 2 respiratory failure",
+    "Community-acquired pneumonia station",
+    "Acute asthma station",
+    "Infective exacerbation of COPD station",
+    "Tuberculosis station",
+    "Suspected lung cancer station",
+    "Pneumothorax station",
+    "Pleural effusion station",
+    "Septic shock (urosepsis) station",
+    "Massive PE station",
+    "ARDS station"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Basic principles of surgery",
+   "sk": [
+    "Surgical positioning: objectives",
+    "Surgical positions and their uses",
+    "Abdominal and other skin incisions",
+    "Scalpel blades",
+    "Laparoscopy: pneumoperitoneum and benefits",
+    "Suture sizes",
+    "Non-absorbable sutures",
+    "Absorbable sutures",
+    "Needles and suture techniques",
+    "Intraoperative haemostasis techniques",
+    "Monopolar vs bipolar diathermy",
+    "Surgical drains",
+    "Nasogastric tube: indications, contraindications, complications"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Standards for asepsis in surgery",
+   "sk": [
+    "Asepsis, antisepsis, sterilisation and surgical asepsis: definitions",
+    "Surgical asepsis: the three core skills",
+    "Principles of surgical asepsis (sterile field rules)",
+    "Surgical asepsis: components for equipment, staff and patient",
+    "Hand hygiene: types, role and WHO durations",
+    "WHO recommendations for surgical hand preparation",
+    "Surgical scrub protocol with medicated soap",
+    "WHO surgical handrub technique (alcohol-based)",
+    "Glove pyramid: when to use sterile vs examination gloves",
+    "Preparing the patient's surgical field"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Wounds, burns, frostbite and energy injuries",
+   "sk": [
+    "Skin: layers and functions",
+    "Wounds: definition, open vs closed, mechanisms",
+    "Surgical wound classification and SSI risk",
+    "Wound types by depth",
+    "Phases of wound healing",
+    "Types of wound healing (intention)",
+    "Factors affecting wound healing and complications",
+    "Surgical site infection: levels",
+    "Burns: categories and depth (degree)",
+    "Burns: size (rule of nines) and major burn thresholds",
+    "Burns: inhalation injury",
+    "Burns: shock and systemic complications",
+    "Chemical burns: pathophysiology and management",
+    "Electrical burns",
+    "Cold injuries: frostbite, non-freezing injury and hypothermia"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Shock in the surgical patient",
+   "sk": [
+    "Shock: definition and pathophysiology (cellular, microvascular)",
+    "Shock: systemic pathophysiology (CVS, respiratory, renal, endocrine)",
+    "Shock: classification and haemodynamic profiles",
+    "Recognition of shock",
+    "Trauma-induced coagulopathy and the lethal triad",
+    "Haemorrhage classes I–IV (ATLS, 70 kg adult)",
+    "Initial management of haemorrhagic shock (ABCDE)",
+    "Vascular access and initial fluid therapy in haemorrhage",
+    "Response to initial fluid resuscitation",
+    "Vasopressors and inotropes in shock",
+    "Shock: special considerations"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Trauma: ATLS",
+   "sk": [
+    "ATLS preparation: prehospital and hospital phase (MIST handover)",
+    "Triage: multiple casualties vs mass casualties",
+    "Primary survey: ABCDE and the 10-second assessment",
+    "Primary survey: Airway with cervical spine motion restriction",
+    "Primary survey: Breathing and ventilation",
+    "Primary survey: Circulation with haemorrhage control",
+    "Primary survey: Disability and Exposure",
+    "Adjuncts to the primary survey",
+    "Secondary survey and its adjuncts",
+    "Transfer, definitive care and the trauma team"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Acute appendicitis",
+   "sk": [
+    "Acute appendicitis: definition, epidemiology and anatomy",
+    "Appendicitis: pathophysiology (obstruction to perforation)",
+    "Appendicitis: clinical presentation and signs",
+    "Appendicitis: differential diagnosis by patient group",
+    "Appendicitis: laboratory investigations",
+    "Appendicitis: imaging",
+    "Complicated appendicitis",
+    "Appendicitis: management",
+    "Complications of appendicectomy"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Gallstone disease",
+   "sk": [
+    "Gallstone disease: key terms",
+    "Biliary anatomy and physiology",
+    "Gallstones: epidemiology and risk factors",
+    "Types of gallstone",
+    "Spectrum of gallstone disease and site of obstruction",
+    "Natural history: when to treat gallstones",
+    "Biliary colic vs acute cholecystitis",
+    "Diagnosing acute cholecystitis (imaging)",
+    "Acalculous cholecystitis",
+    "Choledocholithiasis and bile duct imaging",
+    "Acute cholangitis",
+    "Comparison of gallstone-related pathology (table)",
+    "Gallstone disease: management summary"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Common surgical pathologies (acute abdomen, hernia)",
+   "sk": [
+    "Acute abdomen: differential diagnosis by region",
+    "Appendicitis case: incisions, complications and paediatric pathway",
+    "Gallstone case: complications and pathway",
+    "Hernia: definition, classification by behaviour and types",
+    "Hernia: risk factors",
+    "Hernia: diagnosis",
+    "Hernia classifications: Aachen (inguinal) and EHS",
+    "Hernia repair: operative techniques and mesh positions"
+   ]
+  },
+  {
+   "c": "Surgery",
+   "t": "Neurosurgery (spine)",
+   "sk": [
+    "Spinal anatomy: motion segment, columns, cord",
+    "Spinal cord blood supply",
+    "Examination: MRC power, sensory grading, UMN vs LMN",
+    "Spinal neurologic syndromes compared",
+    "Radiculopathy and disc herniation",
+    "Lumbar stenosis and neurogenic claudication",
+    "Cauda equina vs conus medullaris",
+    "Cervical myelopathy",
+    "Dermatomes, myotomes and reflexes by level",
+    "Spinal cord injury: pathophysiology and assessment",
+    "Shock in spinal trauma",
+    "ASIA impairment scale and incomplete cord syndromes",
+    "Spinal trauma imaging, management and classification",
+    "Spinal cord tumours: classification and features",
+    "Malignant epidural spinal cord compression",
+    "Spinal infection, inflammatory, congenital, deformity and metabolic disease"
+   ]
+  }
+ ]
+}
