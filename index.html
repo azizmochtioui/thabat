@@ -214,6 +214,8 @@ let S=(()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.start)retu
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof syncSoon==='function')syncSoon()};
 S.study=S.study||{exam:'2026-12-29',hours:5,lectures:[]};
 if(!S.mig_finals){S.gymPause={from:'2026-12-14',to:'2027-01-11'};S.study.week=[10.5,10.5,10.5,10.5,10.5,10.5,10.5];S.mig_finals=1}
+if(S.study.first===undefined)S.study.first='Nephrology';
+if(!S.study.planStart){S.study.planStart='2026-12-14';S.study.logFrom=today()}
 if(!S.mig_finals2){S.study.week=[11.5,11.5,11.5,11.5,11.5,5,11.5];S.mig_finals2=1}
 // One-time: add every lecture with its Pass 2 topic list from decks/lectures.json (no manual import needed).
 async function seedLectures(){if(S.mig_lec1)return;try{const a=(await fetch('decks/lectures.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()})).lectures||[];
@@ -266,16 +268,31 @@ const doneMin=d=>S.study.lectures.reduce((a,l)=>a+[1,2,3,4].filter(p=>l.done[p]=
 const bonus=d=>(S.study.bonus||{})[d]||0;
 const capOf=d=>d===today()?Math.max(0,hrs(d)*60+bonus(d)-doneMin(d)):hrs(d)*60;
 function avail(){let m=0;for(let d=today();d<S.study.exam;d=addDays(d,1))m+=capOf(d);return m}
-function plan(){const st=S.study,t=today(),ex=st.exam,p4=addDays(ex,-7),days={};
-  const L=st.lectures.map(l=>{const p=nextPass(l);return{l,p,e:p===1?t:p>4?'9':later(t,addDays(l.done[p-1],GAP[p]),p===4?p4:t)}});
+function plan(t0){const st=S.study,past=!!t0,t=t0||today(),ex=st.exam,p4=addDays(ex,-7),days={};
+  const dn=(l,p)=>l.done[p]&&(!past||l.done[p]<t)?l.done[p]:null,np=l=>{let p=1;while(p<=4&&dn(l,p))p++;return p};
+  const L=st.lectures.map(l=>{const p=np(l);return{l,p,e:p===1?t:p>4?'9':later(t,addDays(dn(l,p-1),GAP[p]),p===4?p4:t)}}).sort((a,b)=>(a.l.c===st.first?0:1)-(b.l.c===st.first?0:1));
   const left=o=>{let m=0;for(let p=o.p;p<=4;p++)m+=PC[p];return m};
   const need=L.reduce((a,o)=>a+left(o),0);
-  for(let d=t;d<ex;d=addDays(d,1)){let used=0;const day=days[d]=[],cap=capOf(d);if(!cap)continue;
+  for(let d=t;d<ex;d=addDays(d,1)){let used=0;const day=days[d]=[],cap=past?hrs(d)*60:capOf(d);if(!cap)continue;
     const pick=(p,lim)=>{for(const o of L){if(o.p!==p||o.e>d)continue;const c=PC[p];if(used>0&&used+c>lim)continue;day.push({l:o.l,p});used+=c;o.p++;o.e=o.p>4?'9':later(addDays(d,GAP[o.p]),o.p===4?p4:d)}};
     // pass 1 must finish 13 days out so passes 2–4 still fit with their gaps; speed it up when behind
     const r1=L.filter(o=>o.p===1).length,dl1=addDays(ex,-13);
     pick(1,d<dl1?Math.min(cap,Math.max(cap*.55,r1*PC[1]/Math.max(1,gap(d,dl1)))):cap);[4,3,2].forEach(p=>pick(p,cap));pick(1,cap)}
   return{days,need,short:L.reduce((a,o)=>a+left(o),0)}}
+// Past days: the plan is rebuilt every day, so each day's list is saved the first time it is seen (S.study.log).
+// Days before the log existed are replayed from planStart, counting only passes ticked before that day.
+function logToday(){const st=S.study,t=today();if(!st.lectures.length||!st.planStart||t<st.planStart)return;const lg=st.log||(st.log={}),cur=lg[t]||[];
+  const q=[...(plan().days[t]||[]).map(x=>[x.l.id,x.p]),...st.lectures.flatMap(l=>[1,2,3,4].filter(p=>l.done[p]===t).map(p=>[l.id,p]))];
+  const add=q.filter(x=>!cur.some(y=>y[0]===x[0]&&y[1]===x[1]));if(add.length){lg[t]=cur.concat(add);save()}}
+function pastDay(d){const st=S.study,lg=(st.log||{})[d];
+  if(lg)return{saved:true,items:lg.map(([id,p])=>({l:st.lectures.find(l=>l.id===id),p})).filter(x=>x.l)};
+  const k=st.planStart+'|'+st.lectures.length+'|'+st.first+'|'+JSON.stringify(st.week);if(!pastDay.c||pastDay.k!==k){pastDay.c=plan(st.planStart);pastDay.k=k}
+  return{saved:false,items:(pastDay.c.days[d]||[]).map(x=>({l:x.l,p:x.p}))}}
+function pastCard(){const st=S.study,t=today();if(!st.lectures.length||!st.planStart||st.planStart>=t)return'';
+  const ds=[];for(let d=addDays(t,-1);d>=st.planStart;d=addDays(d,-1))ds.push(d);
+  return `<h2>Past days</h2><div class="card"><div class="note" style="margin:0 0 6px">Plan started ${nice(st.planStart,{weekday:'short',day:'numeric',month:'long'})}. Days before ${nice(st.logFrom||t,{day:'numeric',month:'short'})} show the plan as laid out on the start day; later days are saved as they were planned.</div>${ds.map(d=>{const pd=pastDay(d),it=pd.items,pm=it.reduce((a,x)=>a+PC[x.p],0),ok=it.filter(x=>x.l.done[x.p]&&x.l.done[x.p]<=d).length;
+    return `<details class="lec"><summary><span>${nice(d,{weekday:'short',day:'numeric',month:'short'})}</span><small>${ok}/${it.length} done · ${f1(pm/60)} of ${f1(hrs(d))} h planned · ${f1(doneMin(d)/60)} h done</small></summary>${it.length?it.map(x=>{const w=x.l.done[x.p],st_=w&&w<=d?'<span class="chk on">✓</span>':w?'<span class="chk">↻</span>':'<span class="chk" style="color:var(--bad,#e5484d)">✕</span>';
+      return `<div class="row" style="padding:6px 0">${st_}<span class="sp"><b style="display:block">${esc(x.l.t)}</b><small style="display:block">${esc(x.l.c)} · pass ${x.p} · ${PC[x.p]} min${w&&w>d?' · done later, '+nice(w,{day:'numeric',month:'short'}):!w?' · missed':''}</small></span></div>`}).join(''):'<div class="empty" style="padding:8px 0">Nothing was planned.</div>'}</details>`}).join('')}</div>`}
 // smallest extra hours per day (in 0.5 h steps) that makes the plan fit
 function extraNeeded(){const st=S.study,keep=st.week,base=[0,1,2,3,4,5,6].map(i=>{const v=keep&&keep[i];return v!==''&&v!=null?+v:st.hours});let x=0;
   try{for(x=.5;x<=10;x+=.5){st.week=base.map(v=>v+x);if(plan().short<=0)break}}finally{st.week=keep}return x>10?null:x}
@@ -395,13 +412,14 @@ function vProgress(){const t=today(),sess=Object.values(S.workouts).filter(w=>w.
   <h2>Sync</h2><div class="card" id="sync">${syncCard()}</div>
   <h2>Backup</h2><div class="card"><div class="note" style="margin:0">A copy of everything as a file. Export now and then.</div><button class="ghost" data-a="export">Export data</button><label class="ghost" style="text-align:center;font-size:15px;margin:10px 0 0">Import data<input type="file" accept=".json" data-f="import" hidden></label></div>`}
 
-function vStudy(){const st=S.study,t=today(),n=st.lectures.length,dl=gap(t,st.exam),pl=plan(),q=pl.days[t]||[],ps=l=>[1,2,3,4].filter(p=>l.done[p]).length;
+function vStudy(){logToday();const st=S.study,t=today(),n=st.lectures.length,dl=gap(t,st.exam),pl=plan(),q=pl.days[t]||[],ps=l=>[1,2,3,4].filter(p=>l.done[p]).length;
   const courses=[...new Set([...COURSES,...st.lectures.map(l=>l.c)])],doneP=st.lectures.reduce((a,l)=>a+ps(l),0);
   const qMin=q.reduce((s,x)=>s+PC[x.p],0),p1=st.lectures.filter(l=>l.done[1]).length,mc=st.lectures.flatMap(l=>l.mcq||[]),mr=mc.reduce((a,x)=>a+x.r,0),mn=mc.reduce((a,x)=>a+x.n,0);
   let h=`<div class="eyebrow">Finals · ${nice(st.exam,{day:'numeric',month:'long'})}</div><h1>Study</h1><div class="sub">${Math.max(0,dl)} days left · ${n} lectures · ${doneP} of ${n*4} passes done</div>`;
   if(n)h+=`<div class="tiles donly"><div class="card"><div class="big">${Math.max(0,dl)}</div><small>days until ${nice(st.exam,{day:'numeric',month:'short'})}</small></div><div class="card"><div class="big">${Math.round(doneP/(n*4)*100)}%</div><small>${doneP} of ${n*4} passes done</small></div><div class="card"><div class="big">${f1(qMin/60)} h</div><small>${q.length} passes today</small></div><div class="card"><div class="big">${p1}/${n}</div><small>first passes · due ${nice(addDays(st.exam,-13),{day:'numeric',month:'short'})}</small></div></div>`;
   const set=`<div class="card"><label style="margin-top:0">Exam date</label><input type="date" data-f="exam" value="${st.exam}">
   <label>Study hours you can give each day</label><div class="week">${[1,2,3,4,5,6,0].map(i=>`<div><div class="note" style="text-align:center;margin:0 0 4px">${'SMTWTFS'[i]}</div><input type="number" inputmode="decimal" step="0.5" min="0" data-f="wh" data-d="${i}" value="${hrs(addDays(t,(i-dow(t)+7)%7))}" style="padding:10px 0;text-align:center"></div>`).join('')}</div>
+  <label>Start with</label><div class="chips">${[['','No preference'],...courses.map(c=>[c,CSHORT[c]||c])].map(([v,n_])=>`<button class="${(st.first||'')===v?'on':''}" data-a="pfirst" data-v="${v}">${n_}</button>`).join('')}</div>
   <div class="note">${f1(avail()/60)} h available before the exam. Pass 1 ~${PC[1]} min · pass 2 ~${PC[2]} · pass 3 ~${PC[3]} · pass 4 ~${PC[4]}. Pass 4 is held for the last 7 days.</div></div>`;
   let fit='';
   if(!n)fit=`<div class="card"><b>Add your lectures to build the plan.</b><div class="note">Paste titles below, or import a lecture file from Claude.</div></div>`;
@@ -421,7 +439,7 @@ function vStudy(){const st=S.study,t=today(),n=st.lectures.length,dl=gap(t,st.ex
     lib+=`<div class="card"><details><summary>${esc(c)}<small>${dp} of ${ls.length*4} passes</small></summary><div class="bar" style="margin-bottom:6px"><i style="width:${dp/(ls.length*4)*100}%"></i></div>${tt?`<div class="note" style="margin:0 0 6px">MCQ accuracy ${Math.round(r/tt*100)}% over ${tt} questions</div>`:''}
     ${ls.map(l=>`<details class="lec"><summary><span>${esc(l.t)}</span><div class="dots">${[1,2,3,4].map(p=>`<i class="${l.done[p]?'on':''}"></i>`).join('')}</div></summary><label>Topic list for pass 2, headings only, one per line</label><textarea data-f="skel" data-id="${l.id}" placeholder="Definition&#10;Causes&#10;Pathophysiology&#10;Clinical features&#10;Diagnosis&#10;Treatment&#10;Complications">${esc((l.sk||[]).join('\n'))}</textarea><button class="ghost" data-a="ldel" data-id="${l.id}">Delete lecture</button></details>`).join('')}</details></div>`});
   if(prog)prog=`<div class="donly"><h2>By course</h2><div class="card cprog">${prog}${mn?`<div class="note" style="margin:0">Overall MCQ accuracy ${Math.round(mr/mn*100)}% over ${mn} questions</div>`:''}</div></div>`;
-  h+=`<div class="dash"><div class="dmain"><div class="o0">${studyTimerCard()}</div><div class="o3">${today_}</div><div class="o4">${load}${coming}</div><div class="o5">${add}</div><div class="o6">${lib}</div></div>
+  h+=`<div class="dash"><div class="dmain"><div class="o0">${studyTimerCard()}</div><div class="o3">${today_}</div><div class="o4">${load}${coming}${pastCard()}</div><div class="o5">${add}</div><div class="o6">${lib}</div></div>
   <div class="dside"><div class="o2"><h2 class="donly">Plan</h2>${fit}</div><div class="o1">${set}</div><div class="o6">${prog}</div></div></div>`;
   return h}
 let pm=null;
@@ -596,6 +614,7 @@ document.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!
   if(a==='fcourse'){fc.course=el.dataset.v;fc.lec='';render()}
   else if(a==='fset'){fc.set=el.dataset.v;render()}
   else if(a==='crun')startRun(el.dataset.k);
+  else if(a==='pfirst'){S.study.first=el.dataset.v;save();render()}
   else if(a==='callreset'){if(S.allPos)delete S.allPos[allKey()];save();render()}
   else if(a==='cflip'){fc.run.flip=true;drawCard()}
   else if(a==='cgrade'){const c=DECK.find(x=>x.id===fc.run.q[fc.run.i]);grade(c,+el.dataset.g)}
